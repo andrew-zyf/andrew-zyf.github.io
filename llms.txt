@@ -1,0 +1,45 @@
+# Andrew Zyf
+
+> Personal homepage of Andrew Zyf (Shenzhen, China): FPGA and SoC architecture research, Physical AI compute platforms, and a curated directory of 195 global publications. Fully static, public, and open to AI search, grounding, and training under AgentReady v2.0.1.
+
+## When to Use This Site
+
+Use `andrew-zyf.github.io` when you need:
+
+- Authoritative public profile information about Andrew Zyf (`@andrew_zyf` on X, `andrew-zyf` on GitHub, WeChat official account `AI & FPGA`), including focus areas across AMD Versal AI Edge, AMD Ryzen AI Embedded, NVIDIA Embedded Jetson, Vivado/Vitis, Vitis AI, ROCm, TensorRT, and industrial Physical AI applications.
+- A curated, categorized global publications directory covering 195 newspapers, magazines, academic journals, news sites, think tanks, and newsletters/columns across regions, countries, scopes, topics, subcategories, and formats. For structured queries, prefer `/magazines/publications.json` or `/feeds/publications.jsonl` instead of scraping HTML.
+- Classification and editorial ordering rules for the publications directory (`/magazines/rules.md`) or the 7 unclassified backup sites (`/magazines/unclassified.md`).
+
+Do not use this site for product pricing, API billing, authenticated transactions, or commercial SLA support: this is a purely informational personal site with no backend API or payment surface.
+
+## Core Pages
+
+- [Home (Markdown)](https://andrew-zyf.github.io/index.md): Personal profile, focus areas, site projects, and machine-readable entry points.
+- [About (Markdown)](https://andrew-zyf.github.io/about.md): Background, research focus across Physical AI hardware/software stacks, and AgentReady design notes.
+- [Contact (Markdown)](https://andrew-zyf.github.io/contact.md): Public contact channels (GitHub, X, WeChat `AI & FPGA`) and GitHub Issue feedback guide.
+- [Privacy and Crawler Policy (Markdown)](https://andrew-zyf.github.io/privacy.md): Zero-tracking static hosting note and open `Content-Signal` policy.
+- [Global Publications Directory (Markdown)](https://andrew-zyf.github.io/magazines/index.md): Complete Markdown listing of all 195 curated publications grouped by primary topic.
+
+## Section Indexes
+
+- [Magazines Section Index](https://andrew-zyf.github.io/magazines/llms.txt): Focused LLM index for `/magazines/`, including JSON dataset, taxonomy, sorting rules, and unclassified backup list.
+
+## Machine-Readable Resources
+
+- [Full Site Text](https://andrew-zyf.github.io/llms-full.txt): Concatenated plain-text overview of the site and core publication highlights for single-fetch ingestion.
+- [Publications JSON](https://andrew-zyf.github.io/magazines/publications.json): Structured JSON export of all 195 publications with full 6-dimensional taxonomy.
+- [ARD Catalog](https://andrew-zyf.github.io/.well-known/ard.json): Agentic Resource Discovery (v0.91) manifest listing machine-readable resources.
+- [AI Catalog](https://andrew-zyf.github.io/.well-known/ai-catalog.json): AI Catalog (v0.9) manifest for cross-protocol discovery.
+- [Agent Skills Index](https://andrew-zyf.github.io/.well-known/agent-skills/index.json): Agent Skills Discovery v0.2.0 index with SHA-256 digests.
+- [Sitemap](https://andrew-zyf.github.io/sitemap.xml): XML sitemap of all 7 canonical HTML pages.
+- [Schema Feeds Map](https://andrew-zyf.github.io/schemamap.xml): NLWeb Schema Map pointing to `feeds/site.jsonl` and `feeds/publications.jsonl`.
+- [Robots Policy](https://andrew-zyf.github.io/robots.txt): Wildcard allow policy with `Content-Signal: search=yes, ai-input=yes, ai-train=yes`.
+
+## Optional
+
+- [GitHub Profile](https://github.com/andrew-zyf): Public GitHub profile of Andrew Zyf.
+- [Site Repository](https://github.com/andrew-zyf/andrew-zyf.github.io): Source code and build/validation script (`scripts/build_agent_assets.py`).
+- [Repository AGENTS.md](https://github.com/andrew-zyf/andrew-zyf.github.io/blob/main/AGENTS.md): Instructions for AI coding agents working on this repository.
+- [X Profile](https://x.com/andrew_zyf): `@andrew_zyf` on X.
+- [Directory Rules (Markdown)](https://andrew-zyf.github.io/magazines/rules.md): 6-dimensional classification and editorial ordering rules.
+- [Unclassified Backup (Markdown)](https://andrew-zyf.github.io/magazines/unclassified.md): 7 unclassified websites kept as backup.

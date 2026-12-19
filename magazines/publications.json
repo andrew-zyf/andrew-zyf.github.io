@@ -1,0 +1,3529 @@
+{
+  "name": "全球报刊导航 - Andrew Zyf",
+  "source": "https://andrew-zyf.github.io/magazines/",
+  "updated": "2026-12-19",
+  "count": 195,
+  "taxonomy": {
+    "regions": [
+      "亚洲",
+      "北美洲",
+      "大洋洲",
+      "拉丁美洲",
+      "欧洲",
+      "非洲"
+    ],
+    "countries": [
+      "中国",
+      "丹麦",
+      "以色列",
+      "加拿大",
+      "南非",
+      "印度",
+      "哥伦比亚",
+      "墨西哥",
+      "奥地利",
+      "巴西",
+      "德国",
+      "意大利",
+      "挪威",
+      "新加坡",
+      "新西兰",
+      "日本",
+      "智利",
+      "比利时",
+      "法国",
+      "波兰",
+      "澳大利亚",
+      "爱尔兰",
+      "瑞典",
+      "瑞士",
+      "秘鲁",
+      "美国",
+      "肯尼亚",
+      "英国",
+      "荷兰",
+      "葡萄牙",
+      "西班牙",
+      "阿根廷",
+      "韩国"
+    ],
+    "scopes": [
+      "专题/社区",
+      "全国性",
+      "国际性",
+      "地方性"
+    ],
+    "formats": [
+      "博客专栏",
+      "新闻媒体",
+      "杂志期刊",
+      "研究机构",
+      "邮件订阅"
+    ],
+    "topics": {
+      "产品创业": [
+        "创业与创投"
+      ],
+      "商业财经": [
+        "商业与经济",
+        "管理与经营",
+        "经济政策",
+        "经济评论",
+        "营销与广告",
+        "金融市场"
+      ],
+      "文化艺术": [
+        "创意与写作",
+        "文化评论",
+        "文学与写作",
+        "视觉艺术",
+        "趣闻与创意",
+        "音乐与影视"
+      ],
+      "新闻资讯": [
+        "地方新闻",
+        "政治与调查",
+        "数据新闻",
+        "时事评论",
+        "综合新闻"
+      ],
+      "智库政策": [
+        "公共政策",
+        "国防与安全",
+        "国际关系",
+        "社会调查"
+      ],
+      "生活方式": [
+        "个人成长",
+        "体育赛事",
+        "时尚与设计",
+        "生活技巧"
+      ],
+      "知识学习": [
+        "心理与成长",
+        "思想与随笔"
+      ],
+      "科学研究": [
+        "学术期刊",
+        "社会科学",
+        "科学普及",
+        "自然地理"
+      ],
+      "科技互联网": [
+        "AI 与前沿技术",
+        "云计算与网络基础设施",
+        "半导体产业",
+        "消费电子",
+        "电子设计与嵌入式",
+        "硬件评测",
+        "科技商业",
+        "科技媒体",
+        "科技政策",
+        "软件与工程"
+      ]
+    }
+  },
+  "publications": [
+    {
+      "name": "Foreign Affairs",
+      "translation": "外交事务",
+      "url": "https://www.foreignaffairs.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "智库政策": [
+          "国际关系",
+          "国防与安全"
+        ],
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "智库政策"
+    },
+    {
+      "name": "Foreign Policy",
+      "translation": "外交政策",
+      "url": "https://foreignpolicy.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "智库政策": [
+          "国际关系",
+          "国防与安全"
+        ],
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "智库政策"
+    },
+    {
+      "name": "The New York Times",
+      "translation": "纽约时报",
+      "url": "https://www.nytimes.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Washington Post",
+      "translation": "华盛顿邮报",
+      "url": "https://www.washingtonpost.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Wall Street Journal",
+      "translation": "华尔街日报",
+      "url": "https://www.wsj.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Reuters",
+      "translation": "路透社",
+      "url": "https://www.reuters.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "BBC",
+      "translation": "英国广播公司",
+      "url": "https://www.bbc.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "NBC News",
+      "translation": "美国全国广播公司新闻",
+      "url": "https://www.nbcnews.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "USA Today",
+      "translation": "今日美国",
+      "url": "https://www.usatoday.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Christian Science Monitor",
+      "translation": "基督教科学箴言报",
+      "url": "https://www.csmonitor.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The New York Sun",
+      "translation": "纽约太阳报",
+      "url": "https://www.nysun.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Bloomberg",
+      "translation": "彭博社",
+      "url": "https://www.bloomberg.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "金融市场"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Business Insider",
+      "translation": "商业内幕",
+      "url": "https://www.businessinsider.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "CNBC",
+      "translation": "美国消费者新闻与商业频道",
+      "url": "https://www.cnbc.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "金融市场"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Forbes",
+      "translation": "福布斯",
+      "url": "https://www.forbes.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Fortune",
+      "translation": "财富",
+      "url": "https://fortune.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Harvard Business Review",
+      "translation": "哈佛商业评论",
+      "url": "https://hbr.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "商业财经": [
+          "管理与经营"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "MarketWatch",
+      "translation": "市场观察",
+      "url": "https://www.marketwatch.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "金融市场"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Barron's",
+      "translation": "巴伦周刊",
+      "url": "https://www.barrons.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "金融市场"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Inc.",
+      "translation": "公司杂志",
+      "url": "https://www.inc.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "商业财经": [
+          "管理与经营"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Adweek",
+      "translation": "广告周刊",
+      "url": "https://www.adweek.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "商业财经": [
+          "营销与广告"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "MIT Sloan Management Review",
+      "translation": "麻省理工斯隆管理评论",
+      "url": "https://sloanreview.mit.edu/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "商业财经": [
+          "管理与经营"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "MIT Technology Review",
+      "translation": "麻省理工科技评论",
+      "url": "https://www.technologyreview.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "科技互联网": [
+          "AI 与前沿技术",
+          "科技政策"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "Wired",
+      "translation": "连线",
+      "url": "https://www.wired.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "科技互联网": [
+          "科技媒体"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "Nature",
+      "translation": "自然",
+      "url": "https://www.nature.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "科学研究": [
+          "学术期刊"
+        ]
+      },
+      "primaryTopic": "科学研究"
+    },
+    {
+      "name": "Science",
+      "translation": "科学",
+      "url": "https://www.science.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "科学研究": [
+          "学术期刊"
+        ]
+      },
+      "primaryTopic": "科学研究"
+    },
+    {
+      "name": "Scientific American",
+      "translation": "科学美国人",
+      "url": "https://www.scientificamerican.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "科学研究": [
+          "科学普及"
+        ]
+      },
+      "primaryTopic": "科学研究"
+    },
+    {
+      "name": "National Geographic",
+      "translation": "国家地理",
+      "url": "https://www.nationalgeographic.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "科学研究": [
+          "自然地理"
+        ],
+        "文化艺术": [
+          "视觉艺术"
+        ]
+      },
+      "primaryTopic": "科学研究"
+    },
+    {
+      "name": "TechCrunch",
+      "translation": "科技创业媒体",
+      "url": "https://techcrunch.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "产品创业": [
+          "创业与创投"
+        ],
+        "科技互联网": [
+          "科技媒体"
+        ]
+      },
+      "primaryTopic": "产品创业"
+    },
+    {
+      "name": "Discover",
+      "translation": "发现杂志",
+      "url": "https://www.discovermagazine.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "科学研究": [
+          "科学普及"
+        ]
+      },
+      "primaryTopic": "科学研究"
+    },
+    {
+      "name": "The Atlantic",
+      "translation": "大西洋月刊",
+      "url": "https://www.theatlantic.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "文化艺术": [
+          "文化评论"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "The New Yorker",
+      "translation": "纽约客",
+      "url": "https://www.newyorker.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "文化艺术": [
+          "文化评论"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "Vanity Fair",
+      "translation": "名利场",
+      "url": "https://www.vanityfair.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "文化艺术": [
+          "文化评论"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "Newsweek",
+      "translation": "新闻周刊",
+      "url": "https://www.newsweek.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "TIME",
+      "translation": "时代周刊",
+      "url": "https://time.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Harper's Magazine",
+      "translation": "哈泼斯杂志",
+      "url": "https://harpers.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "文化艺术": [
+          "文化评论"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "Rolling Stone",
+      "translation": "滚石杂志",
+      "url": "https://www.rollingstone.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "文化艺术": [
+          "音乐与影视"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "New York Magazine",
+      "translation": "纽约杂志",
+      "url": "https://nymag.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "文化艺术": [
+          "文化评论"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "Vogue",
+      "translation": "服饰与美容",
+      "url": "https://www.vogue.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "生活方式": [
+          "时尚与设计"
+        ]
+      },
+      "primaryTopic": "生活方式"
+    },
+    {
+      "name": "GQ",
+      "translation": "智族",
+      "url": "https://www.gq.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "生活方式": [
+          "时尚与设计"
+        ]
+      },
+      "primaryTopic": "生活方式"
+    },
+    {
+      "name": "Los Angeles Times",
+      "translation": "洛杉矶时报",
+      "url": "https://www.latimes.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Boston Globe",
+      "translation": "波士顿环球报",
+      "url": "https://www.bostonglobe.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Chicago Tribune",
+      "translation": "芝加哥论坛报",
+      "url": "https://www.chicagotribune.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "New York Post",
+      "translation": "纽约邮报",
+      "url": "https://nypost.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "San Francisco Chronicle",
+      "translation": "旧金山纪事报",
+      "url": "https://www.sfchronicle.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Seattle Times",
+      "translation": "西雅图时报",
+      "url": "https://www.seattletimes.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Dallas Morning News",
+      "translation": "达拉斯晨报",
+      "url": "https://www.dallasnews.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Houston Chronicle",
+      "translation": "休斯敦纪事报",
+      "url": "https://www.houstonchronicle.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Philadelphia Inquirer",
+      "translation": "费城问询报",
+      "url": "https://www.inquirer.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Tampa Bay Times",
+      "translation": "坦帕湾时报",
+      "url": "https://www.tampabay.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Baltimore Sun",
+      "translation": "巴尔的摩太阳报",
+      "url": "https://www.baltimoresun.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "地方新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Globe and Mail",
+      "translation": "环球邮报",
+      "url": "https://www.theglobeandmail.com/",
+      "region": "北美洲",
+      "country": "加拿大",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "National Post",
+      "translation": "国家邮报",
+      "url": "https://nationalpost.com/",
+      "region": "北美洲",
+      "country": "加拿大",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Toronto Star",
+      "translation": "多伦多星报",
+      "url": "https://www.thestar.com/",
+      "region": "北美洲",
+      "country": "加拿大",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Financial Post",
+      "translation": "金融邮报",
+      "url": "https://financialpost.com/",
+      "region": "北美洲",
+      "country": "加拿大",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Vancouver Sun",
+      "translation": "温哥华太阳报",
+      "url": "https://vancouversun.com/",
+      "region": "北美洲",
+      "country": "加拿大",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Maclean's",
+      "translation": "麦克林杂志",
+      "url": "https://macleans.ca/",
+      "region": "北美洲",
+      "country": "加拿大",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Le Devoir",
+      "translation": "责任报（法语）",
+      "url": "https://www.ledevoir.com/",
+      "region": "北美洲",
+      "country": "加拿大",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Financial Times",
+      "translation": "金融时报",
+      "url": "https://www.ft.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "The Economist",
+      "translation": "经济学人",
+      "url": "https://www.economist.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ],
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "The Telegraph",
+      "translation": "每日电讯报",
+      "url": "https://www.telegraph.co.uk/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Times & The Sunday Times",
+      "translation": "泰晤士报 / 星期日泰晤士报",
+      "url": "https://www.thetimes.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Observer",
+      "translation": "观察家报",
+      "url": "https://observer.co.uk/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Independent",
+      "translation": "独立报",
+      "url": "https://www.independent.co.uk/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Spectator",
+      "translation": "旁观者",
+      "url": "https://spectator.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "New Statesman",
+      "translation": "新政治家",
+      "url": "https://www.newstatesman.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Irish Times",
+      "translation": "爱尔兰时报",
+      "url": "https://www.irishtimes.com/",
+      "region": "欧洲",
+      "country": "爱尔兰",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Irish Independent",
+      "translation": "爱尔兰独立报",
+      "url": "https://www.independent.ie/",
+      "region": "欧洲",
+      "country": "爱尔兰",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Le Monde",
+      "translation": "世界报",
+      "url": "https://www.lemonde.fr/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Le Figaro",
+      "translation": "费加罗报",
+      "url": "https://www.lefigaro.fr/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Les Échos",
+      "translation": "回声报",
+      "url": "https://www.lesechos.fr/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Libération",
+      "translation": "解放报",
+      "url": "https://www.liberation.fr/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Le Parisien",
+      "translation": "巴黎人报",
+      "url": "https://www.leparisien.fr/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Le Point",
+      "translation": "观点周刊",
+      "url": "https://www.lepoint.fr/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "L'Express",
+      "translation": "快报",
+      "url": "https://www.lexpress.fr/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "L'Équipe",
+      "translation": "队报",
+      "url": "https://www.lequipe.fr/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "生活方式": [
+          "体育赛事"
+        ]
+      },
+      "primaryTopic": "生活方式"
+    },
+    {
+      "name": "Paris Match",
+      "translation": "巴黎竞赛画报",
+      "url": "https://www.parismatch.com/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "文化艺术": [
+          "文化评论"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "Elle",
+      "translation": "世界时装之苑（法国版）",
+      "url": "https://www.elle.fr/",
+      "region": "欧洲",
+      "country": "法国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "生活方式": [
+          "时尚与设计"
+        ]
+      },
+      "primaryTopic": "生活方式"
+    },
+    {
+      "name": "Der Spiegel",
+      "translation": "明镜周刊",
+      "url": "https://www.spiegel.de/",
+      "region": "欧洲",
+      "country": "德国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Süddeutsche Zeitung",
+      "translation": "南德意志报",
+      "url": "https://www.sueddeutsche.de/",
+      "region": "欧洲",
+      "country": "德国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Frankfurter Allgemeine Zeitung",
+      "translation": "法兰克福汇报",
+      "url": "https://www.faz.net/",
+      "region": "欧洲",
+      "country": "德国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Die Zeit",
+      "translation": "时代周报",
+      "url": "https://www.zeit.de/",
+      "region": "欧洲",
+      "country": "德国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Die Welt",
+      "translation": "世界报",
+      "url": "https://www.welt.de/",
+      "region": "欧洲",
+      "country": "德国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Handelsblatt",
+      "translation": "商报",
+      "url": "https://www.handelsblatt.com/",
+      "region": "欧洲",
+      "country": "德国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Bild",
+      "translation": "图片报",
+      "url": "https://www.bild.de/",
+      "region": "欧洲",
+      "country": "德国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "WirtschaftsWoche",
+      "translation": "经济周刊",
+      "url": "https://www.wiwo.de/",
+      "region": "欧洲",
+      "country": "德国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Die Presse",
+      "translation": "新闻报",
+      "url": "https://www.diepresse.com/",
+      "region": "欧洲",
+      "country": "奥地利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Der Standard",
+      "translation": "标准报",
+      "url": "https://www.derstandard.at/",
+      "region": "欧洲",
+      "country": "奥地利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Corriere della Sera",
+      "translation": "晚邮报",
+      "url": "https://www.corriere.it/",
+      "region": "欧洲",
+      "country": "意大利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "La Repubblica",
+      "translation": "共和国报",
+      "url": "https://www.repubblica.it/",
+      "region": "欧洲",
+      "country": "意大利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Il Sole 24 Ore",
+      "translation": "24小时太阳报",
+      "url": "https://www.ilsole24ore.com/",
+      "region": "欧洲",
+      "country": "意大利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "La Stampa",
+      "translation": "新闻报",
+      "url": "https://www.lastampa.it/",
+      "region": "欧洲",
+      "country": "意大利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Il Messaggero",
+      "translation": "信使报",
+      "url": "https://www.ilmessaggero.it/",
+      "region": "欧洲",
+      "country": "意大利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Milano Finanza",
+      "translation": "米兰金融报",
+      "url": "https://www.milanofinanza.it/",
+      "region": "欧洲",
+      "country": "意大利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "金融市场"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "El País",
+      "translation": "国家报",
+      "url": "https://elpais.com/",
+      "region": "欧洲",
+      "country": "西班牙",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "El Mundo",
+      "translation": "世界报",
+      "url": "https://www.elmundo.es/",
+      "region": "欧洲",
+      "country": "西班牙",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "La Vanguardia",
+      "translation": "先锋报",
+      "url": "https://www.lavanguardia.com/",
+      "region": "欧洲",
+      "country": "西班牙",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "ABC",
+      "translation": "ABC 报",
+      "url": "https://www.abc.es/",
+      "region": "欧洲",
+      "country": "西班牙",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Marca",
+      "translation": "马卡报",
+      "url": "https://www.marca.com/",
+      "region": "欧洲",
+      "country": "西班牙",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "生活方式": [
+          "体育赛事"
+        ]
+      },
+      "primaryTopic": "生活方式"
+    },
+    {
+      "name": "Expansión",
+      "translation": "扩张报",
+      "url": "https://www.expansion.com/",
+      "region": "欧洲",
+      "country": "西班牙",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "金融市场"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Público",
+      "translation": "公众报",
+      "url": "https://www.publico.pt/",
+      "region": "欧洲",
+      "country": "葡萄牙",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "NRC Handelsblad",
+      "translation": "新鹿特丹商业报",
+      "url": "https://www.nrc.nl/",
+      "region": "欧洲",
+      "country": "荷兰",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "De Volkskrant",
+      "translation": "人民报",
+      "url": "https://www.volkskrant.nl/",
+      "region": "欧洲",
+      "country": "荷兰",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Dagens Nyheter",
+      "translation": "每日新闻报",
+      "url": "https://www.dn.se/",
+      "region": "欧洲",
+      "country": "瑞典",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Svenska Dagbladet",
+      "translation": "瑞典日报",
+      "url": "https://www.svd.se/",
+      "region": "欧洲",
+      "country": "瑞典",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Aftenposten",
+      "translation": "晚邮报",
+      "url": "https://www.aftenposten.no/",
+      "region": "欧洲",
+      "country": "挪威",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Berlingske",
+      "translation": "贝林时报",
+      "url": "https://www.berlingske.dk/",
+      "region": "欧洲",
+      "country": "丹麦",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Neue Zürcher Zeitung",
+      "translation": "新苏黎世报",
+      "url": "https://www.nzz.ch/",
+      "region": "欧洲",
+      "country": "瑞士",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Le Temps",
+      "translation": "时报",
+      "url": "https://www.letemps.ch/",
+      "region": "欧洲",
+      "country": "瑞士",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Gazeta Wyborcza",
+      "translation": "选举报",
+      "url": "https://www.wyborcza.pl/",
+      "region": "欧洲",
+      "country": "波兰",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Australian Financial Review",
+      "translation": "澳大利亚金融评论",
+      "url": "https://www.afr.com/",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "The Sydney Morning Herald",
+      "translation": "悉尼先驱晨报",
+      "url": "https://www.smh.com.au/",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Age",
+      "translation": "时代报",
+      "url": "https://www.theage.com.au/",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Australian",
+      "translation": "澳大利亚人报",
+      "url": "https://www.theaustralian.com.au/",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The New Zealand Herald",
+      "translation": "新西兰先驱报",
+      "url": "https://www.nzherald.co.nz/",
+      "region": "大洋洲",
+      "country": "新西兰",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Brisbane Times",
+      "translation": "布里斯班时报",
+      "url": "https://www.brisbanetimes.com.au/",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "WAtoday",
+      "translation": "西澳今日",
+      "url": "https://www.watoday.com.au/",
+      "region": "大洋洲",
+      "country": "澳大利亚",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "South China Morning Post",
+      "translation": "南华早报",
+      "url": "https://www.scmp.com/",
+      "region": "亚洲",
+      "country": "中国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "CommonWealth Magazine",
+      "translation": "天下杂志",
+      "url": "https://www.cw.com.tw/",
+      "region": "亚洲",
+      "country": "中国",
+      "scope": "地方性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "The News Lens",
+      "translation": "关键评论网",
+      "url": "https://www.thenewslens.com/",
+      "region": "亚洲",
+      "country": "中国",
+      "scope": "地方性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Southern Weekly",
+      "translation": "南方周末",
+      "url": "https://www.infzm.com/",
+      "region": "亚洲",
+      "country": "中国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Caixin Global",
+      "translation": "财新国际",
+      "url": "https://www.caixinglobal.com/",
+      "region": "亚洲",
+      "country": "中国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Nikkei Asia",
+      "translation": "日经亚洲",
+      "url": "https://asia.nikkei.com/",
+      "region": "亚洲",
+      "country": "日本",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "The Japan Times",
+      "translation": "日本时报",
+      "url": "https://www.japantimes.co.jp/",
+      "region": "亚洲",
+      "country": "日本",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Mainichi",
+      "translation": "每日新闻英文版",
+      "url": "https://mainichi.jp/english/",
+      "region": "亚洲",
+      "country": "日本",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Korea JoongAng Daily",
+      "translation": "韩国中央日报",
+      "url": "https://www.koreajoongangdaily.com/",
+      "region": "亚洲",
+      "country": "韩国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Seoul Economic Daily",
+      "translation": "首尔经济日报",
+      "url": "https://www.sedaily.com/",
+      "region": "亚洲",
+      "country": "韩国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济",
+          "金融市场"
+        ],
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "The Times of India",
+      "translation": "印度时报",
+      "url": "https://timesofindia.indiatimes.com/",
+      "region": "亚洲",
+      "country": "印度",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Hindustan Times",
+      "translation": "印度斯坦时报",
+      "url": "https://www.hindustantimes.com/",
+      "region": "亚洲",
+      "country": "印度",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Business Standard",
+      "translation": "商业标准报",
+      "url": "https://www.business-standard.com/",
+      "region": "亚洲",
+      "country": "印度",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "The Economic Times",
+      "translation": "经济时报",
+      "url": "https://economictimes.indiatimes.com/",
+      "region": "亚洲",
+      "country": "印度",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "The Straits Times",
+      "translation": "海峡时报",
+      "url": "https://www.straitstimes.com/",
+      "region": "亚洲",
+      "country": "新加坡",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Business Times",
+      "translation": "商业时报",
+      "url": "https://www.businesstimes.com.sg/",
+      "region": "亚洲",
+      "country": "新加坡",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Tech in Asia",
+      "translation": "亚洲科技",
+      "url": "https://www.techinasia.com/",
+      "region": "亚洲",
+      "country": "新加坡",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "产品创业": [
+          "创业与创投"
+        ],
+        "科技互联网": [
+          "科技媒体"
+        ]
+      },
+      "primaryTopic": "产品创业"
+    },
+    {
+      "name": "Haaretz",
+      "translation": "国土报",
+      "url": "https://www.haaretz.com/",
+      "region": "亚洲",
+      "country": "以色列",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Jerusalem Post",
+      "translation": "耶路撒冷邮报",
+      "url": "https://www.jpost.com/",
+      "region": "亚洲",
+      "country": "以色列",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "La Nación",
+      "translation": "国家报",
+      "url": "https://www.lanacion.com.ar/",
+      "region": "拉丁美洲",
+      "country": "阿根廷",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Clarín",
+      "translation": "号角报",
+      "url": "https://www.clarin.com/",
+      "region": "拉丁美洲",
+      "country": "阿根廷",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "O Globo",
+      "translation": "环球报",
+      "url": "https://oglobo.globo.com/",
+      "region": "拉丁美洲",
+      "country": "巴西",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "O Estado de S. Paulo",
+      "translation": "圣保罗州报",
+      "url": "https://estadao.com.br/",
+      "region": "拉丁美洲",
+      "country": "巴西",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Folha de S. Paulo",
+      "translation": "圣保罗页报",
+      "url": "https://www1.folha.uol.com.br/",
+      "region": "拉丁美洲",
+      "country": "巴西",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "El Mercurio",
+      "translation": "信使报",
+      "url": "https://www.elmercurio.com/",
+      "region": "拉丁美洲",
+      "country": "智利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "La Tercera",
+      "translation": "第三报",
+      "url": "https://www.latercera.com/",
+      "region": "拉丁美洲",
+      "country": "智利",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "El Tiempo",
+      "translation": "时代报",
+      "url": "https://www.eltiempo.com/",
+      "region": "拉丁美洲",
+      "country": "哥伦比亚",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "El Universal",
+      "translation": "环球报",
+      "url": "https://www.eluniversal.com.mx/",
+      "region": "拉丁美洲",
+      "country": "墨西哥",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "El Comercio",
+      "translation": "商业报",
+      "url": "https://elcomercio.pe/",
+      "region": "拉丁美洲",
+      "country": "秘鲁",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "BusinessDay",
+      "translation": "商业日报",
+      "url": "https://www.businessday.co.za/",
+      "region": "非洲",
+      "country": "南非",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "TimesLive",
+      "translation": "时代在线",
+      "url": "https://www.timeslive.co.za/",
+      "region": "非洲",
+      "country": "南非",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Daily Nation",
+      "translation": "每日国家报",
+      "url": "https://nation.africa/",
+      "region": "非洲",
+      "country": "肯尼亚",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Business Daily",
+      "translation": "商业日报",
+      "url": "https://www.businessdailyafrica.com/",
+      "region": "非洲",
+      "country": "肯尼亚",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "The Standard",
+      "translation": "标准报",
+      "url": "https://www.standardmedia.co.ke/",
+      "region": "非洲",
+      "country": "肯尼亚",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Axios",
+      "translation": "简明新闻",
+      "url": "https://www.axios.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "政治与调查"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "HuffPost",
+      "translation": "赫芬顿邮报",
+      "url": "https://www.huffpost.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Politico",
+      "translation": "政客新闻网",
+      "url": "https://www.politico.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "政治与调查"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "The Guardian",
+      "translation": "卫报",
+      "url": "https://www.theguardian.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Rest of World",
+      "translation": "全球科技报道",
+      "url": "https://restofworld.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "科技互联网": [
+          "科技媒体"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "The Intercept",
+      "translation": "截击新闻",
+      "url": "https://theintercept.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "政治与调查"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "McSweeney’s",
+      "translation": "麦克斯威尼文学与幽默",
+      "url": "https://www.mcsweeneys.net/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "文化艺术": [
+          "文学与写作"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "Semafor",
+      "translation": "旗语新闻",
+      "url": "https://www.semafor.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Noema",
+      "translation": "思想杂志",
+      "url": "https://www.noemamag.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "文化艺术": [
+          "文化评论"
+        ],
+        "智库政策": [
+          "公共政策"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "The Pudding",
+      "translation": "布丁数据新闻",
+      "url": "https://pudding.cool/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "数据新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Ars Technica",
+      "translation": "科技深度媒体",
+      "url": "https://arstechnica.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "科技互联网": [
+          "科技媒体"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "Current Affairs",
+      "translation": "时事评论",
+      "url": "https://www.currentaffairs.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "全国性",
+      "formats": [
+        "杂志期刊"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Sixth Tone",
+      "translation": "第六声",
+      "url": "https://www.sixthtone.com/",
+      "region": "亚洲",
+      "country": "中国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Tom's Hardware",
+      "translation": "汤姆硬件",
+      "url": "https://www.tomshardware.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "科技互联网": [
+          "科技媒体",
+          "硬件评测"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "TechRadar",
+      "translation": "科技雷达",
+      "url": "https://www.techradar.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "科技互联网": [
+          "科技媒体",
+          "消费电子"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "Electronic Design",
+      "translation": "电子设计",
+      "url": "https://www.electronicdesign.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体",
+        "杂志期刊"
+      ],
+      "topics": {
+        "科技互联网": [
+          "电子设计与嵌入式",
+          "半导体产业",
+          "科技媒体"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "eeNews Europe",
+      "translation": "欧洲电子工程新闻",
+      "url": "https://www.eenewseurope.com/",
+      "region": "欧洲",
+      "country": "比利时",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "科技互联网": [
+          "电子设计与嵌入式",
+          "半导体产业",
+          "科技媒体"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "SDxCentral",
+      "translation": "云计算与网络基础设施资讯",
+      "url": "https://www.sdxcentral.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体",
+        "杂志期刊"
+      ],
+      "topics": {
+        "科技互联网": [
+          "云计算与网络基础设施",
+          "AI 与前沿技术",
+          "科技媒体"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "Wccftech",
+      "translation": "硬件与科技资讯",
+      "url": "https://wccftech.com/",
+      "region": "北美洲",
+      "country": "加拿大",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "科技互联网": [
+          "科技媒体",
+          "硬件评测",
+          "消费电子",
+          "半导体产业"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "The Paper",
+      "translation": "澎湃新闻",
+      "url": "https://www.thepaper.cn/",
+      "region": "亚洲",
+      "country": "中国",
+      "scope": "全国性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "新闻资讯": [
+          "综合新闻",
+          "政治与调查",
+          "时事评论"
+        ]
+      },
+      "primaryTopic": "新闻资讯"
+    },
+    {
+      "name": "Noahpinion",
+      "translation": "诺亚经济评论",
+      "url": "https://noahpinion.substack.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏",
+        "邮件订阅"
+      ],
+      "topics": {
+        "商业财经": [
+          "经济评论"
+        ],
+        "智库政策": [
+          "公共政策"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Pew Research Center",
+      "translation": "皮尤研究中心",
+      "url": "https://www.pewresearch.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "研究机构"
+      ],
+      "topics": {
+        "智库政策": [
+          "社会调查"
+        ],
+        "科学研究": [
+          "社会科学"
+        ]
+      },
+      "primaryTopic": "智库政策"
+    },
+    {
+      "name": "Brookings Institution",
+      "translation": "布鲁金斯学会",
+      "url": "https://www.brookings.edu/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "研究机构"
+      ],
+      "topics": {
+        "智库政策": [
+          "公共政策",
+          "国际关系"
+        ],
+        "商业财经": [
+          "经济政策"
+        ]
+      },
+      "primaryTopic": "智库政策"
+    },
+    {
+      "name": "RAND",
+      "translation": "兰德公司",
+      "url": "https://www.rand.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "研究机构"
+      ],
+      "topics": {
+        "智库政策": [
+          "国防与安全",
+          "公共政策"
+        ]
+      },
+      "primaryTopic": "智库政策"
+    },
+    {
+      "name": "CSIS",
+      "translation": "战略与国际问题研究中心",
+      "url": "https://www.csis.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "研究机构"
+      ],
+      "topics": {
+        "智库政策": [
+          "国防与安全",
+          "国际关系"
+        ],
+        "科技互联网": [
+          "科技政策"
+        ]
+      },
+      "primaryTopic": "智库政策"
+    },
+    {
+      "name": "CFR",
+      "translation": "美国外交关系协会",
+      "url": "https://www.cfr.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "研究机构"
+      ],
+      "topics": {
+        "智库政策": [
+          "国际关系",
+          "公共政策"
+        ]
+      },
+      "primaryTopic": "智库政策"
+    },
+    {
+      "name": "Hudson Institute",
+      "translation": "哈德逊研究所",
+      "url": "https://www.hudson.org/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "研究机构"
+      ],
+      "topics": {
+        "智库政策": [
+          "国防与安全",
+          "国际关系"
+        ]
+      },
+      "primaryTopic": "智库政策"
+    },
+    {
+      "name": "Boing Boing",
+      "translation": "科技文化趣闻",
+      "url": "https://boingboing.net/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "文化艺术": [
+          "趣闻与创意"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "Marginal Revolution",
+      "translation": "边际革命",
+      "url": "https://marginalrevolution.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "商业财经": [
+          "经济评论"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Cal Newport",
+      "translation": "卡尔·纽波特",
+      "url": "https://www.newyorker.com/contributors/cal-newport",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "知识学习": [
+          "心理与成长"
+        ]
+      },
+      "primaryTopic": "知识学习"
+    },
+    {
+      "name": "The New Yorker · Columnists",
+      "translation": "纽约客专栏",
+      "url": "https://www.newyorker.com/news/our-columnists",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "文化艺术": [
+          "文化评论"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "Tynan",
+      "translation": "泰南个人博客",
+      "url": "https://tynan.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "生活方式": [
+          "个人成长"
+        ]
+      },
+      "primaryTopic": "生活方式"
+    },
+    {
+      "name": "Tyler Cowen · Bloomberg",
+      "translation": "彭博专栏",
+      "url": "https://www.bloomberg.com/opinion/authors/AS6n2t3d_iA/tyler-cowen",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "商业财经": [
+          "经济评论"
+        ]
+      },
+      "primaryTopic": "商业财经"
+    },
+    {
+      "name": "Adam Grant",
+      "translation": "亚当·格兰特",
+      "url": "https://adamgrant.net/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏",
+        "邮件订阅"
+      ],
+      "topics": {
+        "知识学习": [
+          "心理与成长"
+        ]
+      },
+      "primaryTopic": "知识学习"
+    },
+    {
+      "name": "Austin Kleon",
+      "translation": "奥斯汀·克莱恩",
+      "url": "https://austinkleon.substack.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏",
+        "邮件订阅"
+      ],
+      "topics": {
+        "文化艺术": [
+          "创意与写作"
+        ]
+      },
+      "primaryTopic": "文化艺术"
+    },
+    {
+      "name": "Paul Graham",
+      "translation": "保罗·格雷厄姆",
+      "url": "https://paulgraham.com/articles.html",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "产品创业": [
+          "创业与创投"
+        ]
+      },
+      "primaryTopic": "产品创业"
+    },
+    {
+      "name": "Gwern",
+      "translation": "格温研究博客",
+      "url": "https://gwern.net/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "科技互联网": [
+          "AI 与前沿技术"
+        ],
+        "科学研究": [
+          "科学普及"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "Wait But Why",
+      "translation": "等等，为什么",
+      "url": "https://waitbutwhy.com/homepage",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "知识学习": [
+          "思想与随笔"
+        ],
+        "科学研究": [
+          "科学普及"
+        ]
+      },
+      "primaryTopic": "知识学习"
+    },
+    {
+      "name": "Lifehacker",
+      "translation": "生活技巧",
+      "url": "https://lifehacker.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "生活方式": [
+          "生活技巧"
+        ]
+      },
+      "primaryTopic": "生活方式"
+    },
+    {
+      "name": "The Tao of Mac",
+      "translation": "技术博客",
+      "url": "https://taoofmac.com/",
+      "region": "欧洲",
+      "country": "葡萄牙",
+      "scope": "专题/社区",
+      "formats": [
+        "博客专栏"
+      ],
+      "topics": {
+        "科技互联网": [
+          "软件与工程"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "SemiAnalysis",
+      "translation": "半导体分析",
+      "url": "https://semianalysis.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "研究机构",
+        "博客专栏",
+        "邮件订阅"
+      ],
+      "topics": {
+        "科技互联网": [
+          "半导体产业",
+          "AI 与前沿技术"
+        ],
+        "商业财经": [
+          "商业与经济"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "Stratechery",
+      "translation": "科技商业战略",
+      "url": "https://stratechery.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "博客专栏",
+        "邮件订阅"
+      ],
+      "topics": {
+        "科技互联网": [
+          "科技商业"
+        ],
+        "商业财经": [
+          "商业与经济",
+          "管理与经营"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "The Register",
+      "translation": "企业科技新闻",
+      "url": "https://www.theregister.com/",
+      "region": "欧洲",
+      "country": "英国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体"
+      ],
+      "topics": {
+        "科技互联网": [
+          "科技媒体",
+          "云计算与网络基础设施",
+          "AI 与前沿技术",
+          "软件与工程"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    },
+    {
+      "name": "EE Times",
+      "translation": "电子工程专辑",
+      "url": "https://www.eetimes.com/",
+      "region": "北美洲",
+      "country": "美国",
+      "scope": "国际性",
+      "formats": [
+        "新闻媒体",
+        "杂志期刊"
+      ],
+      "topics": {
+        "科技互联网": [
+          "电子设计与嵌入式",
+          "半导体产业",
+          "科技媒体"
+        ]
+      },
+      "primaryTopic": "科技互联网"
+    }
+  ]
+}

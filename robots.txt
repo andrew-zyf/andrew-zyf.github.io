@@ -1,0 +1,11 @@
+# https://andrew-zyf.github.io/robots.txt
+# Public personal site and curated global publications directory.
+# AI search, grounding, and training crawlers are welcome.
+
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+Sitemap: https://andrew-zyf.github.io/sitemap.xml
+schemamap: https://andrew-zyf.github.io/schemamap.xml
+Agentmap: https://andrew-zyf.github.io/.well-known/ard.json

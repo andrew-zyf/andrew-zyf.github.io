@@ -1,0 +1,24 @@
+# Global Publications Directory (Andrew Zyf)
+
+> Curated directory of 195 global newspapers, magazines, academic journals, news outlets, think tanks, and newsletters/columns with 6-dimensional classification and official website links.
+
+## When to Use This Section
+
+- Use `/magazines/publications.json` for exact filtering, counting, or listing by `region`, `country`, `scope`, `topics`, `subcategories`, or `formats`.
+- Use `/magazines/index.md` when reading the full catalog as clean Markdown grouped by primary topic.
+- Use `/magazines/rules.md` to understand classification dimensions and the editorial recommendation order (first 24 flagship outlets).
+- Use `/magazines/unclassified.md` to inspect the 7 unclassified backup websites.
+- When running inside a WebMCP-enabled browser on `https://andrew-zyf.github.io/magazines/`, use `search_publications`, `filter_publications`, `reset_publication_filters`, and `get_directory_taxonomy`.
+
+## Directory Resources
+
+- [HTML Interactive Directory](https://andrew-zyf.github.io/magazines/): Live search and 6-dimensional dropdown filters for 195 sites.
+- [Structured JSON Dataset](https://andrew-zyf.github.io/magazines/publications.json): Complete JSON array of 195 entries plus taxonomy dictionary.
+- [Schema.org JSONL Feed](https://andrew-zyf.github.io/feeds/publications.jsonl): One Schema.org JSON-LD object per publication (195 lines).
+- [Full Markdown Catalog](https://andrew-zyf.github.io/magazines/index.md): All 195 publications organized by primary topic.
+- [Classification and Sorting Rules](https://andrew-zyf.github.io/magazines/rules.md): Complete rules and editorial recommendation order.
+- [Unclassified Backup List](https://andrew-zyf.github.io/magazines/unclassified.md): 7 unclassified backup sites.
+
+## Parent Site
+
+- [Site Root llms.txt](https://andrew-zyf.github.io/llms.txt): Back to Andrew Zyf main LLM index.

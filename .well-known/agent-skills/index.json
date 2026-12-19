@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "explore-andrew-zyf-site",
+      "type": "skill-md",
+      "description": "Retrieve verified public profile facts, focus areas (FPGA, SoC, Physical AI), contact channels, and machine-readable entry points from andrew-zyf.github.io. Use when answering questions about Andrew Zyf or discovering resources on this site.",
+      "url": "/.well-known/agent-skills/explore-andrew-zyf-site/SKILL.md",
+      "digest": "sha256:79b4b15a7d50de3df2e6a42f51c9274b26f3af8f664cd961554fe535b76ca366"
+    },
+    {
+      "name": "query-global-publications",
+      "type": "skill-md",
+      "description": "Query and filter the curated directory of 195 global newspapers, magazines, journals, think tanks, and columns hosted at andrew-zyf.github.io/magazines/. Use when recommending authoritative global media or filtering publications by region, country, scope, topic, or format.",
+      "url": "/.well-known/agent-skills/query-global-publications/SKILL.md",
+      "digest": "sha256:57e23eefa18bf790f0f84c1ca32e23480475387a5fd61eb329f892019c705553"
+    }
+  ]
+}

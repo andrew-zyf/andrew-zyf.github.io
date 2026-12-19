@@ -1,0 +1,287 @@
+# Andrew Zyf: Full Site Content (llms-full.txt)
+
+> Consolidated plain-text reference for https://andrew-zyf.github.io/ generated on 2026-12-19.
+
+---
+
+# Andrew Zyf
+
+> 专注FPGA与SoC架构研究，持续关注物理AI的落地与演进。常驻中国深圳，维护195个站点的全球报刊导航与AgentReady v2.0.1开放资源。
+
+## 核心简介
+
+本站点既是Andrew Zyf的个人名片，也是一套面向人类访客与AI Agent的公开信息入口，静态托管于GitHub Pages，无需登录即可访问。
+
+- **研究与工程关注**：围绕AMD自适应SoC、嵌入式AI计算平台与NVIDIA Jetson生态，持续追踪FPGA与异构SoC架构在物理AI中的落地路径。
+- **公开导航与开放格式**：维护全球报刊导航（195个站点，另有7个待归类站点备份），全站提供HTML、Markdown镜像、Schema.org JSON-LD/JSONL、JSON数据集与WebMCP浏览器端工具。
+
+## 关注方向
+
+### 物理AI计算平台
+
+- AMD Versal AI Edge
+- AMD Ryzen AI Embedded
+- NVIDIA Embedded Jetson
+
+### 开发工具与AI软件栈
+
+- AMD Vivado/Vitis
+- AMD Vitis AI
+- AMD ROCm
+- NVIDIA TensorRT
+
+### 应用领域
+
+- 多传感器融合与感知
+- 机器视觉
+- 高速接口与数据传输
+- 高清视频处理
+- 多轴伺服与运动控制
+
+## 站点与公开项目
+
+- [全球报刊导航](https://andrew-zyf.github.io/magazines/)：收录195个全球报纸、杂志、期刊、新闻媒体、智库政策与博客专栏，支持6维筛选与关键词检索。
+- [分类与排序规则](https://andrew-zyf.github.io/magazines/rules.html)：6维分类体系与编辑推荐顺序说明。
+- [待归类备份列表](https://andrew-zyf.github.io/magazines/unclassified.html)：7个待归类网站。
+- [关于Andrew Zyf](https://andrew-zyf.github.io/about/)：研究聚焦与开放设计说明。
+- [联系方式](https://andrew-zyf.github.io/contact/)：GitHub、X（`@andrew_zyf`）与微信公众号「AI & FPGA」。
+- [隐私与爬虫策略](https://andrew-zyf.github.io/privacy/)：纯静态托管、无追踪Cookie及AI爬虫开放声明。
+
+## AgentReady机器可读入口
+
+- [llms.txt](https://andrew-zyf.github.io/llms.txt)：精简版站点索引与When to Use指引
+- [llms-full.txt](https://andrew-zyf.github.io/llms-full.txt)：全站核心内容合并文本
+- [publications.json](https://andrew-zyf.github.io/magazines/publications.json)：195个报刊条目的结构化JSON数据
+- [ard.json](https://andrew-zyf.github.io/.well-known/ard.json)：Agentic Resource Discovery（ARD v0.91）清单
+- [ai-catalog.json](https://andrew-zyf.github.io/.well-known/ai-catalog.json)：AI Catalog v0.9资源清单
+- [agent-skills/index.json](https://andrew-zyf.github.io/.well-known/agent-skills/index.json)：Agent Skills v0.2.0技能索引
+- [sitemap.xml](https://andrew-zyf.github.io/sitemap.xml)：规范页面站点地图
+- [schemamap.xml](https://andrew-zyf.github.io/schemamap.xml)：NLWeb Schema Feeds索引
+- [仓库AGENTS.md](https://github.com/andrew-zyf/andrew-zyf.github.io/blob/main/AGENTS.md)：面向编程Agent的仓库说明
+
+## 社交链接
+
+- X（Twitter）：[https://x.com/andrew_zyf](https://x.com/andrew_zyf)
+- GitHub：[https://github.com/andrew-zyf](https://github.com/andrew-zyf)
+- 微信公众号：AI & FPGA
+- 地点：中国·深圳（Shenzhen, Guangdong, CN）
+
+求知若饥，虚心若愚。
+
+---
+
+# 关于Andrew Zyf
+
+常驻中国深圳，长期专注FPGA与SoC架构研究，持续关注物理AI（Physical AI）计算平台与工程应用的落地与演进。
+
+## 技术聚焦与研究脉络
+
+物理AI正在将人工智能从纯数字空间推向真实世界中的工业设备、机器视觉系统与智能机器人。与云端大模型不同，边缘物理系统同时受到功耗、延迟、确定性响应、传感器接入与长期供货周期的约束，因此需要CPU、GPU、FPGA可编程逻辑与专用AI引擎的异构协同。
+
+长期关注集中在三个层次：
+
+1. **物理AI计算平台**：AMD Versal AI Edge、AMD Ryzen AI Embedded与NVIDIA Embedded Jetson等异构计算平台的架构特性、接口能力与部署边界。
+2. **开发工具与AI软件栈**：AMD Vivado/Vitis硬件开发流、AMD Vitis AI、AMD ROCm与NVIDIA TensorRT等推理优化软件栈的演进与工程实操。
+3. **典型物理应用领域**：多传感器融合与感知、机器视觉、高速接口与数据传输、高清视频处理以及多轴伺服与运动控制。
+
+## 本站点包含什么
+
+- **个人主页**（`https://andrew-zyf.github.io/`）：汇总研究定位、技术关注方向、公开社交账号与微信公众号「AI & FPGA」入口。
+- **全球报刊导航**（`https://andrew-zyf.github.io/magazines/`）：收录195个全球报纸、杂志、学术期刊、新闻媒体、智库政策与博客专栏，另设7个待归类站点备份页（`/magazines/unclassified.html`）与分类排序规则说明（`/magazines/rules.html`）。
+
+本站不发布商业产品、不提供付费订阅或在线交易接口，也不设置登录墙，所有公开内容均可直接浏览。
+
+## 面向人类与AI Agent的开放设计
+
+本站点参照AgentReady v2.0.1开放标准建设，遵循Find / Read / Act三个层次：
+
+- **可发现**：提供`robots.txt`（含`Content-Signal`）、`sitemap.xml`、`schemamap.xml`、`/.well-known/ard.json`与`/.well-known/ai-catalog.json`。
+- **可阅读**：全部核心信息直接呈现在初始HTML与Schema.org JSON-LD中，同时提供各页Markdown镜像、`/llms.txt`、`/llms-full.txt`与`/magazines/publications.json`。
+- **可操作**：在支持WebMCP的浏览器中，首页与报刊导航页通过`document.modelContext.registerTool()`注册只读查询与交互筛选工具。
+
+## 相关页面
+
+- [首页](https://andrew-zyf.github.io/index.md)
+- [联系方式](https://andrew-zyf.github.io/contact.md)
+- [隐私与爬虫策略](https://andrew-zyf.github.io/privacy.md)
+- [站点索引 llms.txt](https://andrew-zyf.github.io/llms.txt)
+
+---
+
+# 联系方式
+
+欢迎就FPGA与SoC架构、物理AI计算平台、开源工具链以及全球报刊导航内容进行交流。以下为全部真实公开渠道。
+
+## 公开社交与代码平台
+
+- **GitHub**：[https://github.com/andrew-zyf](https://github.com/andrew-zyf)（公开仓库与项目动态）
+- **X（Twitter）**：[https://x.com/andrew_zyf](https://x.com/andrew_zyf)（`@andrew_zyf`，日常关注AI、半导体与科技动态）
+- **所在地区**：中国·深圳（Asia/Shanghai，UTC+8）
+
+## 微信公众号：AI & FPGA
+
+公众号名称：**AI & FPGA**。可在微信中搜索或打开[联系页面](https://andrew-zyf.github.io/contact/)扫描二维码关注，也可通过公众号后台留言沟通。
+
+## 报刊导航建议与问题反馈
+
+如果发现全球报刊导航中存在失效链接、分类偏差、名称译法待优化，或希望推荐优质站点，建议直接在本站点GitHub仓库提交Issue：
+
+- [https://github.com/andrew-zyf/andrew-zyf.github.io/issues](https://github.com/andrew-zyf/andrew-zyf.github.io/issues)
+
+反馈时请尽量附上站点名称、官方HTTPS链接、建议所属地区与内容领域，便于核实与维护。
+
+本站不公开个人电子邮箱或电话号码，请优先通过上述公开平台沟通。
+
+---
+
+# 隐私与爬虫策略
+
+本页说明andrew-zyf.github.io如何处理访问隐私、第三方外链，以及面向搜索引擎与AI Agent的内容抓取策略。
+
+## 静态托管与数据收集
+
+本站点为纯静态网站，托管于GitHub Pages。站内没有任何用户注册、登录、表单提交、支付或评论功能，也没有接入第三方广告网络或行为追踪分析脚本。
+
+- **Cookie与本地存储**：本站不写入追踪Cookie，也不使用`localStorage`记录访问者画像。
+- **服务端基础日志**：GitHub Pages可能按其隐私声明处理标准HTTP访问日志以保障安全与稳定性，站点维护者无法获取访客个人身份信息。
+- **浏览器端WebMCP工具**：首页与报刊导航页注册的WebMCP工具仅读取当前页面公开内容或静态JSON文件，所有检索与筛选均在本地浏览器完成，不向任何第三方服务器回传数据。
+
+## 外部链接说明
+
+本站点（尤其是全球报刊导航）包含大量指向外部官方网站的链接。外链统一标注`target="_blank"`与`rel="noopener noreferrer"`。访问第三方网站时，请以对方各自的隐私政策与服务条款为准。
+
+## AI爬虫与内容使用声明
+
+本站全部公开内容面向人类读者、搜索引擎与AI Agent全面开放，完整策略见`/robots.txt`：
+
+```txt
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+```
+
+- **search=yes**：允许搜索引擎索引本站公开页面并返回链接与摘要。
+- **ai-input=yes**：允许AI助手与Agent在实时检索（RAG/Grounding）时读取并引用本站内容。
+- **ai-train=yes**：允许合规抓取的AI模型使用本站公开文本用于模型训练与改进。
+
+## 更正与移除
+
+如需更正或移除已收录链接，请前往[联系页面](https://andrew-zyf.github.io/contact/)通过GitHub Issue或微信公众号留言说明。
+
+---
+
+# 分类与排序规则
+
+收录报纸、杂志、期刊及新闻网站、智库政策网站和博客专栏；其余未迁入的资源保留在“待归类”备份页。
+
+## 分类维度
+
+- **洲/地区**：北美洲、欧洲、大洋洲、亚洲、拉丁美洲、非洲。
+- **国家**：按网站所属国家归类，与内容覆盖范围分开；国家选项随洲/地区联动。
+- **覆盖范围**：国际性、全国性、地方性、专题/社区。
+- **内容领域**：共 9 个领域。一个网站可归入多个领域，其中一个为主要领域。
+- **细分类**：在领域内进一步细分，一个网站可包含多个细分类。
+- **内容形式**：新闻媒体、杂志期刊、研究机构、博客专栏、邮件订阅。一个网站可具有多种形式。
+
+## 内容领域与细分类
+
+编辑推荐站点优先，其他站点按下列领域顺序排列。
+
+- **新闻资讯**：时事评论 · 综合新闻 · 地方新闻 · 政治与调查 · 数据新闻
+- **商业财经**：商业与经济 · 金融市场 · 管理与经营 · 营销与广告 · 经济评论 · 经济政策
+- **科技互联网**：AI 与前沿技术 · 科技政策 · 科技媒体 · 硬件评测 · 消费电子 · 电子设计与嵌入式 · 半导体产业 · 云计算与网络基础设施 · 软件与工程 · 科技商业
+- **科学研究**：学术期刊 · 科学普及 · 自然地理 · 社会科学
+- **智库政策**：国际关系 · 国防与安全 · 公共政策 · 社会调查
+- **文化艺术**：视觉艺术 · 文化评论 · 音乐与影视 · 文学与写作 · 趣闻与创意 · 创意与写作
+- **生活方式**：时尚与设计 · 体育赛事 · 个人成长 · 生活技巧
+- **产品创业**：创业与创投
+- **知识学习**：心理与成长 · 思想与随笔
+
+## 筛选与搜索
+
+- 默认显示全部网站。重置后，六个筛选恢复“全部”，并清空搜索内容。
+- 多个筛选同时生效，只显示满足全部条件的网站。领域筛选同时匹配主要领域和次要领域。
+- 切换洲/地区会将国家重置为“全部”；切换内容领域会将细分类重置为“全部”。其余筛选保持不变。
+- 国家选项按所选洲/地区生成；细分类按所选领域生成，按收录数据中首次出现的顺序排列。这两个选项列表不受其他筛选限制。
+- 搜索支持网站中英文名称、网址、国家及分类。不区分大小写；多个关键词用空格分隔，全部关键词都匹配才会显示。
+
+## 排序规则
+
+按以下优先级逐项比较。前一项相同时，再比较下一项。
+
+- **编辑推荐顺序**：推荐站点按下方清单顺序排在最前，其他网站随后显示。搜索与筛选只保留匹配网站，推荐站点之间始终保持清单顺序。推荐顺序不是实时流量榜或可信度评级。
+- **搜索相关性**：名称完全匹配 → 名称以关键词开头 → 名称包含完整关键词 → 名称匹配部分搜索词 → 仅国家、分类等信息匹配。中英文名称均参与比较。
+- **主要领域匹配**：选定领域后，以该领域为主要内容的网站，排在仅将其作为次要领域的网站之前。
+- **内容领域**：非推荐站点在未选择领域时，按“内容领域与细分类”中的顺序排列；选定领域后，直接比较内容形式。
+- **内容形式**：新闻媒体 → 杂志期刊 → 研究机构 → 博客专栏 → 邮件订阅。具有多种形式时，采用其中最靠前的形式。
+- **覆盖范围**：国际性 → 全国性 → 地方性 → 专题/社区。
+- **国家、名称与网址**：国家待核实的站点后置；其余依次按国家名称、网站原文名称排序，支持数字顺序比较并忽略大小写；仍相同时按完整网址排列。
+待归类页保留搜索与主要领域匹配优先，随后按博客专栏、社区论坛、聚合导航排列，同形式内将国家待核实的站点后置，再按国家、名称与网址排序。
+
+排序采用编辑推荐与固定规则，不使用实时 AI 判断、个人点击记录或个性化画像。搜索不提供语义检索或拼写纠错。
+
+## 编辑推荐顺序
+
+以下是当前的 24 个推荐站点。清单顺序具有最高排序优先级，搜索和筛选后仍保持匹配推荐站点的相对顺序。
+
+- [Reuters (路透社)](https://www.reuters.com/)
+- [BBC (英国广播公司)](https://www.bbc.com/)
+- [The New York Times (纽约时报)](https://www.nytimes.com/)
+- [The Guardian (卫报)](https://www.theguardian.com/)
+- [The Washington Post (华盛顿邮报)](https://www.washingtonpost.com/)
+- [Bloomberg (彭博社)](https://www.bloomberg.com/)
+- [Financial Times (金融时报)](https://www.ft.com/)
+- [The Wall Street Journal (华尔街日报)](https://www.wsj.com/)
+- [The Economist (经济学人)](https://www.economist.com/)
+- [Nikkei Asia (日经亚洲)](https://asia.nikkei.com/)
+- [Caixin Global (财新国际)](https://www.caixinglobal.com/)
+- [MIT Technology Review (麻省理工科技评论)](https://www.technologyreview.com/)
+- [Wired (连线)](https://www.wired.com/)
+- [Ars Technica (科技深度媒体)](https://arstechnica.com/)
+- [TechCrunch (科技创业媒体)](https://techcrunch.com/)
+- [Nature (自然)](https://www.nature.com/)
+- [Science (科学)](https://www.science.org/)
+- [Scientific American (科学美国人)](https://www.scientificamerican.com/)
+- [Foreign Affairs (外交事务)](https://www.foreignaffairs.com/)
+- [Foreign Policy (外交政策)](https://foreignpolicy.com/)
+- [The Atlantic (大西洋月刊)](https://www.theatlantic.com/)
+- [The New Yorker (纽约客)](https://www.newyorker.com/)
+- [National Geographic (国家地理)](https://www.nationalgeographic.com/)
+- [Harvard Business Review (哈佛商业评论)](https://hbr.org/)
+
+---
+
+## Global Publications Summary (195 Sites)
+
+For the complete machine-readable catalog, fetch https://andrew-zyf.github.io/magazines/publications.json or https://andrew-zyf.github.io/magazines/index.md.
+
+- [Foreign Affairs (外交事务)](https://www.foreignaffairs.com/): 美国 · 智库政策
+- [Foreign Policy (外交政策)](https://foreignpolicy.com/): 美国 · 智库政策
+- [The New York Times (纽约时报)](https://www.nytimes.com/): 美国 · 新闻资讯
+- [The Washington Post (华盛顿邮报)](https://www.washingtonpost.com/): 美国 · 新闻资讯
+- [The Wall Street Journal (华尔街日报)](https://www.wsj.com/): 美国 · 商业财经
+- [Reuters (路透社)](https://www.reuters.com/): 英国 · 新闻资讯
+- [BBC (英国广播公司)](https://www.bbc.com/): 英国 · 新闻资讯
+- [NBC News (美国全国广播公司新闻)](https://www.nbcnews.com/): 美国 · 新闻资讯
+- [USA Today (今日美国)](https://www.usatoday.com/): 美国 · 新闻资讯
+- [The Christian Science Monitor (基督教科学箴言报)](https://www.csmonitor.com/): 美国 · 新闻资讯
+- [The New York Sun (纽约太阳报)](https://www.nysun.com/): 美国 · 新闻资讯
+- [Bloomberg (彭博社)](https://www.bloomberg.com/): 美国 · 商业财经
+- [Business Insider (商业内幕)](https://www.businessinsider.com/): 美国 · 商业财经
+- [CNBC (美国消费者新闻与商业频道)](https://www.cnbc.com/): 美国 · 商业财经
+- [Forbes (福布斯)](https://www.forbes.com/): 美国 · 商业财经
+- [Fortune (财富)](https://fortune.com/): 美国 · 商业财经
+- [Harvard Business Review (哈佛商业评论)](https://hbr.org/): 美国 · 商业财经
+- [MarketWatch (市场观察)](https://www.marketwatch.com/): 美国 · 商业财经
+- [Barron's (巴伦周刊)](https://www.barrons.com/): 美国 · 商业财经
+- [Inc. (公司杂志)](https://www.inc.com/): 美国 · 商业财经
+- [Adweek (广告周刊)](https://www.adweek.com/): 美国 · 商业财经
+- [MIT Sloan Management Review (麻省理工斯隆管理评论)](https://sloanreview.mit.edu/): 美国 · 商业财经
+- [MIT Technology Review (麻省理工科技评论)](https://www.technologyreview.com/): 美国 · 科技互联网
+- [Wired (连线)](https://www.wired.com/): 美国 · 科技互联网
+- [Nature (自然)](https://www.nature.com/): 英国 · 科学研究
+- [Science (科学)](https://www.science.org/): 美国 · 科学研究
+- [Scientific American (科学美国人)](https://www.scientificamerican.com/): 美国 · 科学研究
+- [National Geographic (国家地理)](https://www.nationalgeographic.com/): 美国 · 科学研究
+- [TechCrunch (科技创业媒体)](https://techcrunch.com/): 美国 · 产品创业
+- [Discover (发现杂志)](https://www.discovermagazine.com/): 美国 · 科学研究

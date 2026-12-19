@@ -1,0 +1,38 @@
+{
+  "specVersion": "0.9",
+  "host": {
+    "displayName": "Andrew Zyf",
+    "identifier": "did:web:andrew-zyf.github.io",
+    "documentationUrl": "https://andrew-zyf.github.io/about/"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:andrew-zyf.github.io:llms:index",
+      "displayName": "Andrew Zyf llms.txt Site Index",
+      "type": "text/plain",
+      "url": "https://andrew-zyf.github.io/llms.txt",
+      "description": "Lean LLM-friendly index covering Andrew Zyf's FPGA/SoC and Physical AI focus areas, public pages, and machine-readable entry points."
+    },
+    {
+      "identifier": "urn:air:andrew-zyf.github.io:publications:json",
+      "displayName": "Global Publications Directory JSON",
+      "type": "application/json",
+      "url": "https://andrew-zyf.github.io/magazines/publications.json",
+      "description": "Structured JSON dataset of 195 global newspapers, magazines, academic journals, think tanks, and columns with 6-dimensional classification."
+    },
+    {
+      "identifier": "urn:air:andrew-zyf.github.io:skills:index",
+      "displayName": "Agent Skills Discovery Index",
+      "type": "application/json",
+      "url": "https://andrew-zyf.github.io/.well-known/agent-skills/index.json",
+      "description": "Agent Skills v0.2.0 discovery index with SHA-256 verified SKILL.md guides for exploring this site and querying the publications directory."
+    },
+    {
+      "identifier": "urn:air:andrew-zyf.github.io:schema:map",
+      "displayName": "NLWeb Schema Feeds Map",
+      "type": "application/xml",
+      "url": "https://andrew-zyf.github.io/schemamap.xml",
+      "description": "Schema Feeds v0.1 map pointing to JSONL Schema.org feeds for site pages and all 195 curated publications."
+    }
+  ]
+}
