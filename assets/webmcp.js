@@ -207,6 +207,85 @@
             }
         },
         {
+            name: "list_site_pages",
+            title: "List Site Pages & Navigation Tree",
+            description: "Return the complete navigation tree of HTML pages on andrew-zyf.github.io with their titles, summaries, and corresponding Markdown or JSON alternatives.",
+            inputSchema: {
+                type: "object",
+                properties: {
+                    section: {
+                        type: "string",
+                        enum: ["all", "profile", "magazines"],
+                        description: "Optional section filter: all, profile, or magazines."
+                    }
+                },
+                additionalProperties: false
+            },
+            annotations: {
+                readOnlyHint: true
+            },
+            execute: async (input = {}) => {
+                const section = typeof input.section === "string" ? input.section : "all";
+                const pages = [
+                    {
+                        section: "profile",
+                        title: "Home",
+                        url: "https://andrew-zyf.github.io/",
+                        markdownUrl: "https://andrew-zyf.github.io/index.md",
+                        summary: "Personal profile and 3 Physical AI / FPGA / SoC focus area cards."
+                    },
+                    {
+                        section: "profile",
+                        title: "About",
+                        url: "https://andrew-zyf.github.io/about/",
+                        markdownUrl: "https://andrew-zyf.github.io/about.md",
+                        summary: "Research focus across heterogeneous compute platforms, toolchains, and edge applications."
+                    },
+                    {
+                        section: "profile",
+                        title: "Contact",
+                        url: "https://andrew-zyf.github.io/contact/",
+                        markdownUrl: "https://andrew-zyf.github.io/contact.md",
+                        summary: "Public contact channels: GitHub, X (@andrew_zyf), WeChat AI & FPGA."
+                    },
+                    {
+                        section: "profile",
+                        title: "Privacy and Crawler Policy",
+                        url: "https://andrew-zyf.github.io/privacy/",
+                        markdownUrl: "https://andrew-zyf.github.io/privacy.md",
+                        summary: "Zero-tracking static hosting note and open Content-Signal crawler policy."
+                    },
+                    {
+                        section: "magazines",
+                        title: "Global Publications Directory",
+                        url: "https://andrew-zyf.github.io/magazines/",
+                        markdownUrl: "https://andrew-zyf.github.io/magazines/index.md",
+                        jsonUrl: "https://andrew-zyf.github.io/magazines/publications.json",
+                        summary: "Interactive directory of 195 curated global newspapers, magazines, journals, think tanks, and columns."
+                    },
+                    {
+                        section: "magazines",
+                        title: "Directory Classification and Sorting Rules",
+                        url: "https://andrew-zyf.github.io/magazines/rules.html",
+                        markdownUrl: "https://andrew-zyf.github.io/magazines/rules.md",
+                        summary: "6-dimensional taxonomy, filtering rules, and editorial recommendation order."
+                    },
+                    {
+                        section: "magazines",
+                        title: "Unclassified Backup List",
+                        url: "https://andrew-zyf.github.io/magazines/unclassified.html",
+                        markdownUrl: "https://andrew-zyf.github.io/magazines/unclassified.md",
+                        summary: "7 unclassified websites kept as backup."
+                    }
+                ].filter((page) => section === "all" || page.section === section);
+                return formatResult({
+                    section,
+                    count: pages.length,
+                    pages
+                });
+            }
+        },
+        {
             name: "get_site_resources",
             title: "Get Machine-Readable Site Resources",
             description: "List all AgentReady machine-readable discovery, markdown, sitemap, schema feed, JSON data, and skill resources published by andrew-zyf.github.io.",

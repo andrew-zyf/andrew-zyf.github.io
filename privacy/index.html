@@ -46,9 +46,9 @@
         <ul class="nav-links">
             <li><a href="/">首页</a></li>
             <li><a href="/#interests">关注方向</a></li>
-            <li><a href="/magazines/">报刊导航</a></li>
             <li><a href="/about/">关于</a></li>
             <li><a href="/contact/">联系</a></li>
+            <li><a href="/magazines/">报刊导航</a></li>
         </ul>
     </nav>
 </header>
@@ -64,38 +64,32 @@
             <ul>
                 <li><strong>Cookie与本地存储</strong>：本站不写入追踪Cookie，也不使用<code>localStorage</code>记录访问者画像。</li>
                 <li><strong>服务端基础日志</strong>：作为托管基础设施，GitHub Pages可能会按其<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">隐私声明 ↗</a>处理标准的HTTP访问日志（例如IP地址与请求路径）用于安全与稳定性保障，站点维护者无法获取访客个人身份信息。</li>
-                <li><strong>浏览器端WebMCP工具</strong>：首页与报刊导航页注册的WebMCP工具仅读取当前页面公开内容或静态JSON文件，所有检索与筛选均在访客本地浏览器内完成，不向任何第三方服务器回传数据。</li>
+                <li><strong>浏览器端检索与筛选</strong>：页面内提供的检索与筛选工具仅在访客本地浏览器中读取公开静态数据，不向任何第三方服务器回传信息。</li>
             </ul>
         </section>
 
         <section class="page-section">
             <h2>外部链接说明</h2>
-            <p>本站点（尤其是<a href="/magazines/">全球报刊导航</a>）包含大量指向外部官方网站的链接。外链统一标注<code>target="_blank"</code>与<code>rel="noopener noreferrer"</code>以降低跨页安全风险。当你访问第三方网站时，请以对方各自的隐私政策与服务条款为准。</p>
+            <p>站内包含指向外部官方网站的链接，外链统一标注<code>target="_blank"</code>与<code>rel="noopener noreferrer"</code>以降低跨页安全风险。当你访问第三方网站时，请以对方各自的隐私政策与服务条款为准。</p>
         </section>
 
         <section class="page-section">
             <h2>AI爬虫与内容使用声明</h2>
-            <p>本站全部公开内容面向人类读者、搜索引擎与AI Agent全面开放。你可以在<a href="/robots.txt">/robots.txt</a>中查看机器可读声明：</p>
+            <p>本站全部公开内容面向人类读者、搜索引擎与AI Agent全面开放，完整机器可读声明位于根目录<code>/robots.txt</code>：</p>
             <pre class="code-block"><code>User-agent: *
 Allow: /
 Content-Signal: search=yes, ai-input=yes, ai-train=yes</code></pre>
             <ul>
                 <li><strong>search=yes</strong>：允许搜索引擎索引本站公开页面并返回链接与摘要。</li>
-                <li><strong>ai-input=yes</strong>：允许AI助手与Agent在实时检索（RAG/Grounding）时读取并引用本站内容，建议优先读取<a href="/llms.txt">/llms.txt</a>、各页<code>.md</code>镜像与<a href="/magazines/publications.json">/magazines/publications.json</a>。</li>
+                <li><strong>ai-input=yes</strong>：允许AI助手与Agent在实时检索（RAG/Grounding）时读取并引用本站内容。</li>
                 <li><strong>ai-train=yes</strong>：允许合规抓取的AI模型使用本站公开文本用于模型训练与改进。</li>
             </ul>
         </section>
 
         <section class="page-section">
             <h2>更正、移除与政策更新</h2>
-            <p>如发现本站收录的信息有误、侵犯权益或需要更新隐私与收录条目，请前往<a href="/contact/">联系页面</a>通过GitHub Issue或微信公众号留言说明。本页面内容如有调整，将直接在此更新并同步修订<code>dateModified</code>与<a href="/privacy.md">/privacy.md</a>。</p>
+            <p>如发现本站收录的信息有误、侵犯权益或需要更新隐私说明与收录条目，请前往<a href="/contact/">联系页面</a>通过GitHub Issue或微信公众号留言说明。本页面内容如有调整，将直接在此更新。</p>
         </section>
-
-        <div class="meta-note">
-            <span>Markdown镜像：<a href="/privacy.md">/privacy.md</a></span>
-            <span>robots.txt：<a href="/robots.txt">/robots.txt</a></span>
-            <span>更新日期：2026年12月19日</span>
-        </div>
     </article>
 </main>
 
@@ -105,10 +99,8 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes</code></pre>
         <li><a href="/">首页</a></li>
         <li><a href="/about/">关于</a></li>
         <li><a href="/contact/">联系</a></li>
-        <li><a href="/magazines/">报刊导航</a></li>
-        <li><a href="/llms.txt">llms.txt</a></li>
+        <li><a href="/privacy/">隐私</a></li>
     </ul>
-    <p class="footer-meta">更新于2026年12月19日 · 静态托管于GitHub Pages</p>
 </footer>
 </body>
 </html>

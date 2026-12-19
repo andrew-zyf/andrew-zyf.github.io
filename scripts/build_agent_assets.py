@@ -643,6 +643,7 @@ def check_all() -> int:
         "llms.txt",
         "llms-full.txt",
         "llms.md",
+        "about/llms.txt",
         "magazines/llms.txt",
         "index.md",
         "about.md",

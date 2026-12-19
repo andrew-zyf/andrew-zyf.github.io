@@ -22,6 +22,7 @@ Do not use this site for product pricing, API billing, authenticated transaction
 
 ## Section Indexes
 
+- [About & Profile Section Index](https://andrew-zyf.github.io/about/llms.txt): Focused LLM index for profile, focus areas, contact channels, and privacy/crawler policies.
 - [Magazines Section Index](https://andrew-zyf.github.io/magazines/llms.txt): Focused LLM index for `/magazines/`, including JSON dataset, taxonomy, sorting rules, and unclassified backup list.
 
 ## Machine-Readable Resources

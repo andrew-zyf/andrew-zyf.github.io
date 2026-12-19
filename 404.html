@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>404 页面未找到 - Andrew Zyf</title>
-    <meta name="description" content="请求的页面不存在。可通过下方导航或AgentReady发现入口返回有效页面。">
+    <meta name="description" content="请求的页面不存在。请返回首页继续浏览。">
     <meta name="robots" content="noindex, follow">
     <meta name="theme-color" content="#0b0f1a">
     <link rel="icon" type="image/png" href="/images/andrew-icon-mono-v2.png">
@@ -20,9 +20,9 @@
         <ul class="nav-links">
             <li><a href="/">首页</a></li>
             <li><a href="/#interests">关注方向</a></li>
-            <li><a href="/magazines/">报刊导航</a></li>
             <li><a href="/about/">关于</a></li>
             <li><a href="/contact/">联系</a></li>
+            <li><a href="/magazines/">报刊导航</a></li>
         </ul>
     </nav>
 </header>
@@ -30,30 +30,28 @@
 <main id="main-content">
     <article class="page-shell">
         <h1>404：页面未找到</h1>
-        <p class="page-intro">你访问的路径在andrew-zyf.github.io上不存在，或已下线（例如历史子页面已移除）。请使用下方有效入口继续浏览。</p>
+        <p class="page-intro">你访问的路径在andrew-zyf.github.io上不存在或已下线，请通过下方入口返回。</p>
 
-        <div class="hero-actions" style="justify-content: flex-start; margin-bottom: 28px;">
+        <div class="hero-actions">
             <a href="/" class="btn btn-primary">返回首页</a>
-            <a href="/magazines/" class="btn">浏览全球报刊导航</a>
             <a href="/about/" class="btn">关于</a>
             <a href="/contact/" class="btn">联系</a>
         </div>
 
-        <section class="page-section">
-            <h2>给AI Agent的路径恢复索引（Markdown）</h2>
-            <p>以下结构化Markdown清单列出了本站全部有效入口，方便自动抓取程序快速恢复：</p>
+        <details class="agent-details">
+            <summary>站点路径索引</summary>
             <pre class="code-block"><code># 404 Not Found
 
 The requested URL does not exist on https://andrew-zyf.github.io/.
 
 ## Valid HTML Pages
 - [Home](https://andrew-zyf.github.io/): Andrew Zyf personal homepage (FPGA, SoC, Physical AI)
-- [Global Publications Directory](https://andrew-zyf.github.io/magazines/): 195 curated publications
-- [Directory Rules](https://andrew-zyf.github.io/magazines/rules.html): Classification and ordering rules
-- [Unclassified Backup](https://andrew-zyf.github.io/magazines/unclassified.html): 7 unclassified sites
 - [About](https://andrew-zyf.github.io/about/): Research focus and site overview
 - [Contact](https://andrew-zyf.github.io/contact/): GitHub, X, and WeChat official account
 - [Privacy &amp; Crawler Policy](https://andrew-zyf.github.io/privacy/): Static hosting and AI crawler policy
+- [Global Publications Directory](https://andrew-zyf.github.io/magazines/): 195 curated publications
+- [Directory Rules](https://andrew-zyf.github.io/magazines/rules.html): Classification and ordering rules
+- [Unclassified Backup](https://andrew-zyf.github.io/magazines/unclassified.html): 7 unclassified sites
 
 ## Machine-Readable Discovery
 - [llms.txt](https://andrew-zyf.github.io/llms.txt)
@@ -61,20 +59,12 @@ The requested URL does not exist on https://andrew-zyf.github.io/.
 - [sitemap.xml](https://andrew-zyf.github.io/sitemap.xml)
 - [publications.json](https://andrew-zyf.github.io/magazines/publications.json)
 - [ard.json](https://andrew-zyf.github.io/.well-known/ard.json)</code></pre>
-        </section>
+        </details>
     </article>
 </main>
 
 <footer class="site-footer">
     <p class="footer-motto">求知若饥，虚心若愚</p>
-    <ul class="footer-links">
-        <li><a href="/">首页</a></li>
-        <li><a href="/about/">关于</a></li>
-        <li><a href="/contact/">联系</a></li>
-        <li><a href="/privacy/">隐私与爬虫策略</a></li>
-        <li><a href="/llms.txt">llms.txt</a></li>
-    </ul>
-    <p class="footer-meta">HTTP 404 · andrew-zyf.github.io</p>
 </footer>
 </body>
 </html>
