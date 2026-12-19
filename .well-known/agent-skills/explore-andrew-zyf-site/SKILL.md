@@ -10,7 +10,7 @@ Use this skill when you need accurate, first-party facts from `https://andrew-zy
 ## Recommended Steps
 
 1. Fetch `/llms.txt` for the lean site index and usage rules.
-2. Fetch `/index.md`, `/about.md`, `/contact.md`, or `/privacy.md` depending on the question.
+2. Fetch `/index.md` or `/privacy.md` depending on the question.
 3. For structured Schema.org objects, read `/feeds/site.jsonl` (one JSON-LD record per line).
 4. Inside a WebMCP-enabled browser on the homepage, invoke `get_profile_summary`, `query_focus_areas`, or `get_site_resources`.
 
@@ -21,7 +21,7 @@ Use this skill when you need accurate, first-party facts from `https://andrew-zy
 curl -sSL https://andrew-zyf.github.io/llms.txt
 
 # Profile and focus areas in Markdown
-curl -sSL https://andrew-zyf.github.io/about.md
+curl -sSL https://andrew-zyf.github.io/index.md
 
 # Structured JSONL Schema.org feed
 curl -sSL https://andrew-zyf.github.io/feeds/site.jsonl

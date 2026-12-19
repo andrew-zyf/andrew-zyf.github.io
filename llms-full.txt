@@ -43,57 +43,9 @@
 - GitHub：[https://github.com/andrew-zyf](https://github.com/andrew-zyf)
 - 微信公众号：AI & FPGA
 - 地点：中国·深圳（Shenzhen, Guangdong, CN）
-- [关于](https://andrew-zyf.github.io/about.md) · [联系](https://andrew-zyf.github.io/contact.md) · [隐私与爬虫策略](https://andrew-zyf.github.io/privacy.md) · [全球报刊导航](https://andrew-zyf.github.io/magazines/index.md)
+- [隐私与爬虫策略](https://andrew-zyf.github.io/privacy.md) · [全球报刊导航](https://andrew-zyf.github.io/magazines/index.md)
 
 求知若饥，虚心若愚。
-
----
-
-# 关于Andrew Zyf
-
-常驻中国深圳，长期专注FPGA与SoC架构研究，持续关注物理AI（Physical AI）计算平台与工程应用的落地与演进。
-
-## 技术聚焦与研究脉络
-
-物理AI正在将人工智能从纯数字空间推向真实世界中的工业设备、机器视觉系统与智能机器人。与云端大模型不同，边缘物理系统同时受到功耗、延迟、确定性响应、多路传感器接入与长期供货周期的约束，因此需要CPU、GPU、FPGA可编程逻辑与专用AI引擎的异构协同。
-
-长期关注集中在三个层次：
-
-1. **物理AI计算平台**：重点跟踪AMD Versal AI Edge、AMD Ryzen AI Embedded与NVIDIA Embedded Jetson等异构计算平台的架构特性、接口能力、算力能效与量产部署边界。
-2. **开发工具与AI软件栈**：关注AMD Vivado/Vitis硬件开发流、AMD Vitis AI、AMD ROCm与NVIDIA TensorRT等编译与推理优化软件栈的演进与工程实操。
-3. **典型物理应用领域**：围绕多传感器融合与感知、机器视觉、高速接口与数据传输、高清视频处理以及多轴伺服与运动控制，观察系统方案如何从原型验证走向稳定量产。
-
-## 站点说明
-
-这是一个克制、纯静态的个人站点，主要用于沉淀个人技术定位、关注方向与公开联络方式，不提供商业产品、付费订阅或用户注册功能，所有公开页面均可直接访问。
-
-- [首页](https://andrew-zyf.github.io/index.md)
-- [联系方式](https://andrew-zyf.github.io/contact.md)
-- [隐私与爬虫策略](https://andrew-zyf.github.io/privacy.md)
-
----
-
-# 联系方式
-
-欢迎就FPGA与SoC架构、物理AI计算平台与开源工具链进行交流。以下为全部公开渠道。
-
-## 公开社交与代码平台
-
-- **GitHub**：[https://github.com/andrew-zyf](https://github.com/andrew-zyf)（公开仓库与项目动态）
-- **X（Twitter）**：[https://x.com/andrew_zyf](https://x.com/andrew_zyf)（`@andrew_zyf`，日常关注AI、半导体、硬件架构与科技行业动态）
-- **所在地区**：中国·深圳（Asia/Shanghai，UTC+8）
-
-## 微信公众号：AI & FPGA
-
-公众号名称：**AI & FPGA**。可在微信中搜索或打开[联系页面](https://andrew-zyf.github.io/contact/)扫描二维码关注，也可通过公众号后台留言沟通。
-
-## 内容纠错与建议
-
-如发现站点内容有误、链接失效，或有收录与改进建议，可直接在本站点GitHub仓库提交Issue：
-
-- [https://github.com/andrew-zyf/andrew-zyf.github.io/issues](https://github.com/andrew-zyf/andrew-zyf.github.io/issues)
-
-本站不公开个人电子邮箱或电话号码，请优先通过上述公开平台联系。
 
 ---
 
@@ -129,7 +81,7 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 ## 更正与移除
 
-如需更正或移除已收录链接，请前往[联系页面](https://andrew-zyf.github.io/contact/)通过GitHub Issue或微信公众号留言说明。
+如需更正或移除已收录链接，请通过[GitHub Issue](https://github.com/andrew-zyf/andrew-zyf.github.io/issues)或微信公众号留言说明。
 
 ---
 

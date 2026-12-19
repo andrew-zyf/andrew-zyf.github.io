@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Retrieve verified public profile facts, focus areas (FPGA, SoC, Physical AI), contact channels, and machine-readable entry points from andrew-zyf.github.io. Use when answering questions about Andrew Zyf or discovering resources on this site.",
       "url": "/.well-known/agent-skills/explore-andrew-zyf-site/SKILL.md",
-      "digest": "sha256:79b4b15a7d50de3df2e6a42f51c9274b26f3af8f664cd961554fe535b76ca366"
+      "digest": "sha256:85e4aef0812840a338029f217b11c16cfd5d34a6743371345976b67725099026"
     },
     {
       "name": "query-global-publications",

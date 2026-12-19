@@ -6,8 +6,6 @@ Personal homepage for [andrew-zyf.github.io](https://andrew-zyf.github.io/), dep
 
 - Homepage: [https://andrew-zyf.github.io/](https://andrew-zyf.github.io/)
 - Global Publications Directory (195 sites): [https://andrew-zyf.github.io/magazines/](https://andrew-zyf.github.io/magazines/)
-- About: [https://andrew-zyf.github.io/about/](https://andrew-zyf.github.io/about/)
-- Contact: [https://andrew-zyf.github.io/contact/](https://andrew-zyf.github.io/contact/)
 - Privacy & Crawler Policy: [https://andrew-zyf.github.io/privacy/](https://andrew-zyf.github.io/privacy/)
 
 ## AgentReady Resources

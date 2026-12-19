@@ -45,6 +45,6 @@ updated: 2026-12-19
 - GitHub：[https://github.com/andrew-zyf](https://github.com/andrew-zyf)
 - 微信公众号：AI & FPGA
 - 地点：中国·深圳（Shenzhen, Guangdong, CN）
-- [关于](https://andrew-zyf.github.io/about.md) · [联系](https://andrew-zyf.github.io/contact.md) · [隐私与爬虫策略](https://andrew-zyf.github.io/privacy.md) · [全球报刊导航](https://andrew-zyf.github.io/magazines/index.md)
+- [隐私与爬虫策略](https://andrew-zyf.github.io/privacy.md) · [全球报刊导航](https://andrew-zyf.github.io/magazines/index.md)
 
 求知若饥，虚心若愚。

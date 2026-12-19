@@ -71,8 +71,6 @@
                     focusAreas,
                     routes: {
                         home: "https://andrew-zyf.github.io/",
-                        about: "https://andrew-zyf.github.io/about/",
-                        contact: "https://andrew-zyf.github.io/contact/",
                         privacy: "https://andrew-zyf.github.io/privacy/",
                         magazines: "https://andrew-zyf.github.io/magazines/"
                     }
@@ -236,20 +234,6 @@
                     },
                     {
                         section: "profile",
-                        title: "About",
-                        url: "https://andrew-zyf.github.io/about/",
-                        markdownUrl: "https://andrew-zyf.github.io/about.md",
-                        summary: "Research focus across heterogeneous compute platforms, toolchains, and edge applications."
-                    },
-                    {
-                        section: "profile",
-                        title: "Contact",
-                        url: "https://andrew-zyf.github.io/contact/",
-                        markdownUrl: "https://andrew-zyf.github.io/contact.md",
-                        summary: "Public contact channels: GitHub, X (@andrew_zyf), WeChat AI & FPGA."
-                    },
-                    {
-                        section: "profile",
                         title: "Privacy and Crawler Policy",
                         url: "https://andrew-zyf.github.io/privacy/",
                         markdownUrl: "https://andrew-zyf.github.io/privacy.md",
@@ -306,8 +290,6 @@
                     llmsMd: "https://andrew-zyf.github.io/llms.md",
                     magazinesLlmsTxt: "https://andrew-zyf.github.io/magazines/llms.txt",
                     indexMarkdown: "https://andrew-zyf.github.io/index.md",
-                    aboutMarkdown: "https://andrew-zyf.github.io/about.md",
-                    contactMarkdown: "https://andrew-zyf.github.io/contact.md",
                     privacyMarkdown: "https://andrew-zyf.github.io/privacy.md",
                     magazinesMarkdown: "https://andrew-zyf.github.io/magazines/index.md",
                     publicationsJson: "https://andrew-zyf.github.io/magazines/publications.json",

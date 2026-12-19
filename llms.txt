@@ -15,14 +15,11 @@ Do not use this site for product pricing, API billing, authenticated transaction
 ## Core Pages
 
 - [Home (Markdown)](https://andrew-zyf.github.io/index.md): Personal profile, focus areas, site projects, and machine-readable entry points.
-- [About (Markdown)](https://andrew-zyf.github.io/about.md): Background, research focus across Physical AI hardware/software stacks, and AgentReady design notes.
-- [Contact (Markdown)](https://andrew-zyf.github.io/contact.md): Public contact channels (GitHub, X, WeChat `AI & FPGA`) and GitHub Issue feedback guide.
 - [Privacy and Crawler Policy (Markdown)](https://andrew-zyf.github.io/privacy.md): Zero-tracking static hosting note and open `Content-Signal` policy.
 - [Global Publications Directory (Markdown)](https://andrew-zyf.github.io/magazines/index.md): Complete Markdown listing of all 195 curated publications grouped by primary topic.
 
 ## Section Indexes
 
-- [About & Profile Section Index](https://andrew-zyf.github.io/about/llms.txt): Focused LLM index for profile, focus areas, contact channels, and privacy/crawler policies.
 - [Magazines Section Index](https://andrew-zyf.github.io/magazines/llms.txt): Focused LLM index for `/magazines/`, including JSON dataset, taxonomy, sorting rules, and unclassified backup list.
 
 ## Machine-Readable Resources

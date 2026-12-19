@@ -38,4 +38,4 @@ Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 ## 更正与移除
 
-如需更正或移除已收录链接，请前往[联系页面](https://andrew-zyf.github.io/contact/)通过GitHub Issue或微信公众号留言说明。
+如需更正或移除已收录链接，请通过[GitHub Issue](https://github.com/andrew-zyf/andrew-zyf.github.io/issues)或微信公众号留言说明。

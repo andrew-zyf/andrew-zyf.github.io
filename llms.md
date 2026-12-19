@@ -12,7 +12,7 @@ updated: 2026-12-19
 
 ## Quick Start for Agents
 
-1. For profile facts (name, location, focus areas, social profiles), fetch [index.md](https://andrew-zyf.github.io/index.md) or [about.md](https://andrew-zyf.github.io/about.md).
+1. For profile facts (name, location, focus areas, social profiles), fetch [index.md](https://andrew-zyf.github.io/index.md).
 2. For structured publication queries, fetch [publications.json](https://andrew-zyf.github.io/magazines/publications.json) (195 items with region, country, scope, topics, subcategories, formats, and official URLs).
 3. For browser-based interaction on the live page, call the WebMCP tools registered on `document.modelContext`: `get_profile_summary`, `query_focus_areas`, `search_publications`, `get_site_resources` (homepage), and `filter_publications`, `reset_publication_filters`, `get_directory_taxonomy` (`/magazines/`).
 4. For the canonical `llms.txt` index, fetch [llms.txt](https://andrew-zyf.github.io/llms.txt).
@@ -39,4 +39,4 @@ for item in tech_sites[:5]:
 ## Policy
 
 - Crawler policy: `User-agent: *`, `Allow: /`, `Content-Signal: search=yes, ai-input=yes, ai-train=yes`.
-- Contact and corrections: [https://andrew-zyf.github.io/contact/](https://andrew-zyf.github.io/contact/) or GitHub Issues.
+- Contact and corrections: [GitHub Issues](https://github.com/andrew-zyf/andrew-zyf.github.io/issues).
