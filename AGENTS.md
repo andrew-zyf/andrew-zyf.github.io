@@ -7,6 +7,7 @@ Instructions for AI coding agents working in `andrew-zyf.github.io`.
 - Pure static website hosted on GitHub Pages (`https://andrew-zyf.github.io/`), with `.nojekyll` enabled so `/.well-known/` is served directly.
 - Conforms to AgentReady v2.0.1 (Find / Read / Act) for informational sites, with full HTML semantic landmarks, Schema.org JSON-LD, Markdown mirrors, `llms.txt`, `sitemap.xml`, `schemamap.xml`, ARD/AI Catalog manifests, Agent Skills v0.2.0, and WebMCP tools (`document.modelContext.registerTool`).
 - Brand name must stay plain ASCII `Andrew Zyf` (styled visually with `.brand-wordmark`). Do not reintroduce stylized Unicode mathematical letters.
+- Keep the visible UI clean, minimal, and free of clutter; expose machine-readable AgentReady entry points (JSON, Markdown, `llms.txt`, catalog manifests, and metadata links) only in invisible/head/well-known locations rather than displaying them prominently on the page.
 
 ## Key Files
 
