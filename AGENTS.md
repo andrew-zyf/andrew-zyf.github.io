@@ -18,7 +18,7 @@ Instructions for AI coding agents working in `andrew-zyf.github.io`.
 - `feeds/site.jsonl`, `feeds/publications.jsonl`, `schemamap.xml`: NLWeb Schema Feeds v0.1 data streams.
 - `assets/webmcp.js`, `assets/magazines-webmcp.js`: Progressive-enhancement WebMCP tools (prefer `document.modelContext`, fallback to `navigator.modelContext`).
 - `.well-known/ard.json`, `.well-known/ai-catalog.json`, `.well-known/agent-skills/`: Discovery catalogs and SHA-256 verified `SKILL.md` guides.
-- `robots.txt`, `sitemap.xml`: Open crawler policy (`Content-Signal: search=yes, ai-input=yes, ai-train=yes`).
+- `robots.txt`, `sitemap.xml`: Disallows Anthropic crawlers (`ClaudeBot`, `Claude-Web`, `Claude-User`, `Claude-SearchBot`, `anthropic-ai`) under MITNC-1.0; open crawler policy (`Content-Signal: search=yes, ai-input=yes, ai-train=yes`) for all other crawlers.
 
 ## Build and Verification
 

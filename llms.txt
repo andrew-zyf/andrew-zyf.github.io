@@ -1,6 +1,6 @@
 # Andrew Zyf
 
-> Personal homepage of Andrew Zyf (Shenzhen, China): FPGA and SoC architecture research, Physical AI compute platforms, and a curated directory of 195 global publications. Fully static, public, and open to AI search, grounding, and training under AgentReady v2.0.1.
+> Personal homepage of Andrew Zyf (Shenzhen, China): FPGA and SoC architecture research, Physical AI compute platforms, and a curated directory of 195 global publications. Fully static, public, and open to search, grounding, and AI crawlers except Anthropic crawlers (MITNC-1.0) under AgentReady v2.0.1.
 
 ## When to Use This Site
 
@@ -15,7 +15,7 @@ Do not use this site for product pricing, API billing, authenticated transaction
 ## Core Pages
 
 - [Home (Markdown)](https://andrew-zyf.github.io/index.md): Personal profile, focus areas, site projects, and machine-readable entry points.
-- [Privacy and Crawler Policy (Markdown)](https://andrew-zyf.github.io/privacy.md): Zero-tracking static hosting note and open `Content-Signal` policy.
+- [Privacy and Crawler Policy (Markdown)](https://andrew-zyf.github.io/privacy.md): Zero-tracking static hosting note, `Content-Signal` policy for non-Anthropic crawlers, and Anthropic crawler exclusion (MITNC-1.0).
 - [Global Publications Directory (Markdown)](https://andrew-zyf.github.io/magazines/index.md): Complete Markdown listing of all 195 curated publications grouped by primary topic.
 
 ## Section Indexes
@@ -31,7 +31,7 @@ Do not use this site for product pricing, API billing, authenticated transaction
 - [Agent Skills Index](https://andrew-zyf.github.io/.well-known/agent-skills/index.json): Agent Skills Discovery v0.2.0 index with SHA-256 digests.
 - [Sitemap](https://andrew-zyf.github.io/sitemap.xml): XML sitemap of all 7 canonical HTML pages.
 - [Schema Feeds Map](https://andrew-zyf.github.io/schemamap.xml): NLWeb Schema Map pointing to `feeds/site.jsonl` and `feeds/publications.jsonl`.
-- [Robots Policy](https://andrew-zyf.github.io/robots.txt): Wildcard allow policy with `Content-Signal: search=yes, ai-input=yes, ai-train=yes`.
+- [Robots Policy](https://andrew-zyf.github.io/robots.txt): Disallows Anthropic crawlers (MITNC-1.0); wildcard allow policy with `Content-Signal: search=yes, ai-input=yes, ai-train=yes` for all other crawlers.
 
 ## Optional
 

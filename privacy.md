@@ -1,9 +1,9 @@
 ---
 title: 隐私与爬虫策略 - Andrew Zyf
-description: andrew-zyf.github.io的隐私说明与AI爬虫开放策略：纯静态托管、无追踪Cookie、对外链隐私的提示，以及Content-Signal开放许可声明。
+description: andrew-zyf.github.io的隐私说明与AI爬虫策略：纯静态托管、无追踪Cookie、对外链隐私的提示，以及MITNC-1.0协议下对非Anthropic爬虫开放、禁止Anthropic爬虫的Content-Signal声明。
 canonical: https://andrew-zyf.github.io/privacy/
 lang: zh-CN
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # 隐私与爬虫策略
@@ -24,17 +24,33 @@ updated: 2026-12-19
 
 ## AI爬虫与内容使用声明
 
-本站全部公开内容面向人类读者、搜索引擎与AI Agent全面开放，完整策略见`/robots.txt`：
+本站全部公开内容面向人类读者、搜索引擎及除Anthropic外的一般AI Agent开放；依据[MITNC-1.0](/LICENSE)协议，明确禁止Anthropic爬虫（`ClaudeBot`、`Claude-Web`、`Claude-User`、`Claude-SearchBot`、`anthropic-ai`）抓取。完整策略见`/robots.txt`：
 
 ```txt
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
 User-agent: *
 Allow: /
 Content-Signal: search=yes, ai-input=yes, ai-train=yes
 ```
 
-- **search=yes**：允许搜索引擎索引本站公开页面并返回链接与摘要。
-- **ai-input=yes**：允许AI助手与Agent在实时检索（RAG/Grounding）时读取并引用本站内容。
-- **ai-train=yes**：允许合规抓取的AI模型使用本站公开文本用于模型训练与改进。
+- **Anthropic爬虫禁抓（MITNC-1.0）**：`ClaudeBot`、`Claude-Web`、`Claude-User`、`Claude-SearchBot`与`anthropic-ai`均被禁止访问本站全部路径，且不授予Anthropic及其关联方任何许可或权利，详见根目录[`/LICENSE`](/LICENSE)（`LicenseRef-MITNC-1.0`）。
+- **search=yes**：允许除Anthropic外的搜索引擎索引本站公开页面并返回链接与摘要。
+- **ai-input=yes**：允许除Anthropic外的AI助手与Agent在实时检索（RAG/Grounding）时读取并引用本站内容。
+- **ai-train=yes**：允许除Anthropic外合规抓取的AI模型使用本站公开文本用于模型训练与改进。
 
 ## 更正与移除
 

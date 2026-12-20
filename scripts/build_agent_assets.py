@@ -21,7 +21,7 @@ from typing import Any
 from urllib.parse import unquote, urlparse
 
 ORIGIN = "https://andrew-zyf.github.io"
-UPDATED_DATE = "2026-12-19"
+UPDATED_DATE = "2026-12-20"
 ROOT = Path(__file__).resolve().parent.parent
 
 PUB_LINK_RE = re.compile(r'<a\s+class="publication"[^>]*>.*?</a>', re.DOTALL)
@@ -654,6 +654,11 @@ def check_all() -> int:
         fail("Missing .nojekyll (required for GitHub Pages to serve .well-known/)")
     robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
     for token in (
+        "User-agent: ClaudeBot\nDisallow: /",
+        "User-agent: Claude-Web\nDisallow: /",
+        "User-agent: Claude-User\nDisallow: /",
+        "User-agent: Claude-SearchBot\nDisallow: /",
+        "User-agent: anthropic-ai\nDisallow: /",
         "Content-Signal: search=yes, ai-input=yes, ai-train=yes",
         f"Sitemap: {ORIGIN}/sitemap.xml",
         f"schemamap: {ORIGIN}/schemamap.xml",

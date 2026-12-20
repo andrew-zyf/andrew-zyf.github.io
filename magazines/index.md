@@ -3,7 +3,7 @@ title: 报刊导航 - Andrew Zyf
 description: 全球195个报纸、杂志、期刊、新闻媒体、智库政策与博客专栏导航。
 canonical: https://andrew-zyf.github.io/magazines/
 lang: zh-CN
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # 报刊导航

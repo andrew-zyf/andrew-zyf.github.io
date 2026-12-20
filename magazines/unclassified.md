@@ -3,7 +3,7 @@ title: 待归类 - 报刊导航 - Andrew Zyf
 description: 待归类的7个网站备份列表，保留原有名称、链接与分类。
 canonical: https://andrew-zyf.github.io/magazines/unclassified.html
 lang: zh-CN
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # 待归类

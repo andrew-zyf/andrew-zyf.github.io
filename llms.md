@@ -3,7 +3,7 @@ title: Andrew Zyf Site Guide for Agents (llms.md)
 description: Markdown mirror of the site index and agent usage guidance for andrew-zyf.github.io.
 canonical: https://andrew-zyf.github.io/llms.txt
 lang: zh-CN
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # Andrew Zyf: Agent Guide
@@ -38,5 +38,5 @@ for item in tech_sites[:5]:
 
 ## Policy
 
-- Crawler policy: `User-agent: *`, `Allow: /`, `Content-Signal: search=yes, ai-input=yes, ai-train=yes`.
+- Crawler policy: Anthropic crawlers (`ClaudeBot`, `Claude-Web`, `Claude-User`, `Claude-SearchBot`, `anthropic-ai`) are disallowed under MITNC-1.0; for all other crawlers, `User-agent: *`, `Allow: /`, `Content-Signal: search=yes, ai-input=yes, ai-train=yes`.
 - Contact and corrections: [GitHub Issues](https://github.com/andrew-zyf/andrew-zyf.github.io/issues).

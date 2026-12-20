@@ -1,6 +1,21 @@
 # https://andrew-zyf.github.io/robots.txt
 # Public personal site and curated global publications directory.
-# AI search, grounding, and training crawlers are welcome.
+# Open to search, grounding, and AI crawlers except Anthropic crawlers (MITNC-1.0).
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
 
 User-agent: *
 Allow: /

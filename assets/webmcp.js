@@ -237,7 +237,7 @@
                         title: "Privacy and Crawler Policy",
                         url: "https://andrew-zyf.github.io/privacy/",
                         markdownUrl: "https://andrew-zyf.github.io/privacy.md",
-                        summary: "Zero-tracking static hosting note and open Content-Signal crawler policy."
+                        summary: "Zero-tracking static hosting note, Content-Signal policy for non-Anthropic crawlers, and Anthropic crawler exclusion (MITNC-1.0)."
                     },
                     {
                         section: "magazines",

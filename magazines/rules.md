@@ -3,7 +3,7 @@ title: 分类与排序规则 - 报刊导航 - Andrew Zyf
 description: 全球报刊导航的6维分类体系、筛选搜索与排序规则说明。
 canonical: https://andrew-zyf.github.io/magazines/rules.html
 lang: zh-CN
-updated: 2026-12-19
+updated: 2026-12-20
 ---
 
 # 分类与排序规则

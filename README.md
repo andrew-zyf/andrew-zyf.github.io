@@ -10,7 +10,7 @@ Personal homepage for [andrew-zyf.github.io](https://andrew-zyf.github.io/), dep
 
 ## AgentReady Resources
 
-- `robots.txt`: Wildcard allow with `Content-Signal: search=yes, ai-input=yes, ai-train=yes`, `Sitemap`, `schemamap`, and `Agentmap`.
+- `robots.txt`: Disallows Anthropic crawlers (MITNC-1.0); wildcard allow with `Content-Signal: search=yes, ai-input=yes, ai-train=yes`, `Sitemap`, `schemamap`, and `Agentmap` for all other crawlers.
 - `sitemap.xml` & `schemamap.xml`: Canonical page map and NLWeb Schema Feeds v0.1 (`feeds/site.jsonl`, `feeds/publications.jsonl`).
 - `llms.txt`, `llms-full.txt`, `llms.md`, `magazines/llms.txt`: LLM indexes and usage guidance.
 - `*.md`: Markdown mirrors for core pages and the publications directory.
@@ -42,3 +42,9 @@ python3 -m http.server 8765
 ```
 
 Then open `http://localhost:8765/`.
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+Licensed under [MITNC-1.0](LICENSE) (`LicenseRef-MITNC-1.0`).
